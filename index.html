@@ -234,26 +234,26 @@
 
       <!-- ===================== Masthead ===================== -->
       <header class="masthead">
-        <p class="mast-date">2026년 11월 28일 토요일 · KST</p>
+        <p class="mast-date">2026년 11월 29일 일요일 · KST</p>
         <h1>오늘의 보안 브리핑</h1>
         <ul class="mast-sub">
           <li>인터넷우체국 해킹…11만 명 개인정보 유출, 맞춤형 보이스피싱 우려</li>
-          <li>수협은행 해킹…고객 54명 정보 유출, 금감원에 사고 보고</li>
-          <li>개인정보 유출 신고 10개월 1,019건…지난해 연간 규모의 2.3배</li>
-          <li>텔레그램, 아이폰 대량 해킹 경고…웹사이트 방문만으로 감염 가능</li>
-          <li>미 공군 핵심 클라우드 '클라우드 원' 해킹…연방기관 사고 잇따라</li>
-          <li>Cacti 제로데이 공개…인증 없이 원격 코드 실행 가능</li>
-          <li>TRENDnet 공유기 CVSS 10.0 원격 명령 실행 취약점…익스플로잇 공개</li>
+          <li>Tenda 공유기 CVSS 10.0 취약점 공개 (CVE-2026-138082)</li>
+          <li>행안부 업무메일 300여 계정 해킹…민원인 유출 통지 여부 논란</li>
+          <li>평강제일교회·한국도서관협회·삼프로TV 해킹 잇따라…민감정보 유출</li>
+          <li>미 공군 '클라우드 원' 해킹…연방기관 사고 잇따라</li>
+          <li>College Board 데이터 유출 확인…무단 비밀번호 변경 뒤</li>
+          <li>Q-Dir·DesktopOK 공급망 침해…Python RAT 유포</li>
           <li>Hugging Face 악성 GGUF LLM 모델로 2,400명 피해</li>
         </ul>
-        <p class="mast-meta">수집 기준 2026년 11월 28일 23:50 KST · 랜섬웨어 유출 현황은 11월 28일 22:19 KST 확인 · 모든 항목에 출처를 표기했습니다</p>
+        <p class="mast-meta">수집 기준 2026년 11월 29일 06:35 KST · 랜섬웨어 유출 현황은 11월 28일 22:19 KST 확인 · 모든 항목에 출처를 표기했습니다</p>
       </header>
 
       <!-- ===================== 1. 경고 배너 ===================== -->
       <div class="alert" role="alert">
         <div class="alert-head">
           <span class="alert-tag">긴급 경보</span>
-          <span class="alert-counts">이번 브리핑 KISA 보안공지 <b>30건</b> · CVE·취약점 <b>272건</b> (CVSS 9.0 이상 134건 포함)</span>
+          <span class="alert-counts">이번 브리핑 KISA 보안공지 <b>30건</b> · CVE·취약점 <b>273건</b> (CVSS 9.0 이상 135건 포함)</span>
         </div>
         <h2>Java4Shell — 인증 없는 원격 코드 실행 주장, KISA 패치 권고 발령</h2>
         <p><strong>Java4Shell</strong> — <strong class="mono">CVE-2026-114938</strong> (CVSS <strong>9.2</strong>, v4.0) — OpenJDK 17.0.6 이상, AVX-512 환경에서 사전 인증 없이 원격 코드 실행이 가능하다는 보고가 11월 17일 나왔고, KISA는 11월 18일 Oracle 보안 업데이트 권고를 게시했습니다. 단, 일부 분석가(Upwind·Equixly)는 실제 영향이 RCE가 아닌 JVM 충돌 수준일 수 있다고 반박하고 있어 <strong>주장이 엇갈리는 상태</strong>입니다. 같은 날 CISA KEV에는 Puppet Enterprise <span class="mono">CVE-2026-115731</span> (9.4)이 등재됐습니다(연방기관 적용 마감 12월 1일).</p>
@@ -263,11 +263,143 @@
       <section aria-labelledby="h-feed" id="sec-feed">
         <div class="sec-head">
           <h2 id="h-feed"><button class="sec-toggle" type="button" aria-expanded="true" aria-controls="body-feed"><span>실시간 뉴스</span><svg class="chev" viewBox="0 0 12 12" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h2>
-          <p>시간순 피드 · 4476건 · 시각은 각 매체 표기 기준(KST), 시각이 확인되지 않은 항목은 날짜만 표기</p>
+          <p>시간순 피드 · 4500건 · 시각은 각 매체 표기 기준(KST), 시각이 확인되지 않은 항목은 날짜만 표기</p>
         </div>
         <div class="sec-body" id="body-feed">
           <div class="sec-inner">
             <div class="feed">
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 06:17</span>
+                      <h3><span class="feed-tag hot">속보</span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138082" target="_blank" rel="noopener">Tenda AC10U 공유기 취약점 (CVE-2026-138082, CVSS 10.0)</a></h3>
+                      <span class="feed-orig">CVE-2026-138082 (CVSS 10.0) — A vulnerability has been found in Tenda AC10U 15.03.06.48_multi_TDE01. This vulnerability affects the function ate_ifconfig_set of the file /bin/httpd</span>
+                      <p class="feed-sum">Tenda AC10U 공유기의 /bin/httpd 내 ate_ifconfig_set 함수에서 발견된 CVSS 10.0 취약점.</p>
+                      <span class="feed-src">NVD</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 06:16</span>
+                      <h3><a href="https://www.texascybersolutions.com/texas-cybersecurity-news/us-government-cyberattacks-november-2026/" target="_blank" rel="noopener">2026년 11월 미국 정부 사이버 공격: 공군·FBI·CIA·재무부</a></h3>
+                      <span class="feed-orig">U.S. Government Cyberattacks in November 2026: Air Force, FBI, CIA and Treasury</span>
+                      <p class="feed-sum">2026년 11월 미 공군·FBI·CIA·재무부를 노린 사이버 공격을 정리한 기사.</p>
+                      <span class="feed-src">Hacker News</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 06:15</span>
+                      <h3><a href="https://www.yna.co.kr/view/AKR20261127145800017" target="_blank" rel="noopener">안티드론·도청탐지까지 시험장으로…AI 커닝에 보안업계 특수</a></h3>
+                      <span class="feed-src">연합뉴스 사회</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 06:00</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE12UG1LS1poZ0tsRDdRZGZGZHNnVWd0allwRHJYWGJUNWxsajhFSGNkRDBySkNTT1ZYdUV5b0RXaEM1Y1NHaEdoX1NNMGNTVHFpQkNjdDlxbm1IUDd6UzYyNGFLSkU?oc=5" target="_blank" rel="noopener">기계 속도로 뚫는 中·北 해커…AI 도구 `아르텍스`로 중무장</a></h3>
+                      <span class="feed-src">디지털데일리</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 05:26</span>
+                      <h3><a href="https://www.dailysecu.com/news/articleView.html?idxno=209829" target="_blank" rel="noopener">[단독] 어린이 화상영어 나오나우 해킹…해커, 수업 예약 무단 취소하고 잔여 수업 횟수도 변경</a></h3>
+                      <span class="feed-src">Dailysecu</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 05:12</span>
+                      <h3><a href="https://www.dailysecu.com/news/articleView.html?idxno=209828" target="_blank" rel="noopener">[단독] 교인 7만 명 규모 평강제일교회 해킹…개인정보·신앙·건강 민감정보까지 유출</a></h3>
+                      <span class="feed-src">Dailysecu</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 04:51</span>
+                      <h3><a href="https://www.dailysecu.com/news/articleView.html?idxno=209827" target="_blank" rel="noopener">[단독] 한국도서관협회 홈페이지 해킹 정황…회원 개인정보 3,283건 유출 추정, CI까지 포함</a></h3>
+                      <span class="feed-src">Dailysecu</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 04:37</span>
+                      <h3><a href="https://www.dailysecu.com/news/articleView.html?idxno=209826" target="_blank" rel="noopener">[단독] 삼프로TV 운영사, 석 달 만에 또 개인정보 유출…무단 접근 보름 뒤 확인</a></h3>
+                      <span class="feed-src">Dailysecu</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 04:17</span>
+                      <h3><a href="https://www.dailysecu.com/news/articleView.html?idxno=209825" target="_blank" rel="noopener">[이슈] 행안부, 업무메일 300여 계정 해킹 당해…민원인도 유출 통지 받았나</a></h3>
+                      <span class="feed-src">Dailysecu</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 03:54</span>
+                      <h3><a href="https://www.dailysecu.com/news/articleView.html?idxno=209824" target="_blank" rel="noopener">고고엑스 기업 물류 플랫폼서 고객사 담당자 정보 1,000여 건 유출</a></h3>
+                      <span class="feed-src">Dailysecu</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 03:45</span>
+                      <h3><a href="https://www.dailysecu.com/news/articleView.html?idxno=209823" target="_blank" rel="noopener">용인 다보스병원 홈페이지 해킹…이용자 개인정보 조회·추출 정황 확인</a></h3>
+                      <span class="feed-src">Dailysecu</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 02:54</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMiSkFVX3lxTE9naWJBR1RzMml4S1RVMlR4Nm4wTWNPRVhwM0VwYXRnTEhaeDZCUzZEN1A2Y0pfZE10N0tjTktTaHlnTUUzX3dRelJn?oc=5" target="_blank" rel="noopener">클라우드 관리 허점이 국가 에너지망을 흔들었다 — 애저 취약점 사건의 실제 교훈</a></h3>
+                      <span class="feed-src">얼리어답터뉴스</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 02:54</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GajB4bTFyWndlZEE4QWZERFl3Q2FKNDl6NzBZeXU2UjVQRExjQWFENnlWSnkweGtNNko1ejljSFVSbjJLLTE3c3RCb2c4QW5DTHo0?oc=5" target="_blank" rel="noopener">클라우드 관리 허점이 국가 에너지망을 흔들었다 — 애저 취약점 사건의 실제 교훈</a></h3>
+                      <span class="feed-src">유스연합</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 02:51</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OT2FjNWRWMVRWZTNsME1DM3dEOEFTWG5ab285dHlYZmRXV2RHaTMwVzFUMkhGM3A4S1BvR0czbE1VdFNzVUJtZENFaS1mWkV3S2g0?oc=5" target="_blank" rel="noopener">관리 평면을 겨냥한 애저 취약점, 클라우드 비용 계산식을 바꾸다</a></h3>
+                      <span class="feed-src">유스연합</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 02:45</span>
+                      <h3><a href="https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/" target="_blank" rel="noopener">칼리지보드, 무단 비밀번호 변경 뒤 데이터 유출 확인</a></h3>
+                      <span class="feed-orig">College Board confirms data breach after unauthorized password changes</span>
+                      <p class="feed-sum">미국 대학입시 주관 기관 칼리지보드가 무단 비밀번호 변경 이후 데이터 유출을 확인했다.</p>
+                      <span class="feed-src">BleepingComputer</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 01:30</span>
+                      <h3><a href="https://securityboulevard.com/2026/11/from-zero-to-10k-the-solo-founder-ai-playbook-chapter-by-chapter/" target="_blank" rel="noopener">0에서 1만 달러까지: 1인 창업자 AI 플레이북</a></h3>
+                      <span class="feed-orig">From Zero to $10K: The Solo Founder AI Playbook, Chapter by Chapter</span>
+                      <p class="feed-sum">1인 창업자를 위한 AI 활용 플레이북 연재.</p>
+                      <span class="feed-src">Security Boulevard</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 00:32</span>
+                      <h3><a href="https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/" target="_blank" rel="noopener">Q-Dir·DesktopOK 윈도우 유틸리티 침해…Python RAT 유포에 악용</a></h3>
+                      <span class="feed-orig">Q-Dir and DesktopOK Windows utilities compromised to push Python RAT</span>
+                      <p class="feed-sum">인기 윈도우 유틸리티 Q-Dir와 DesktopOK가 침해돼 Python 원격제어 악성코드 유포에 악용됐다.</p>
+                      <span class="feed-src">BleepingComputer</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 00:22</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE4yUDFzY2MzcHFwZUthQW5EWEpEOGI3bWdZR2JiVGRaT3prRlFOZXQ3d3BLcVBQT3dfSGU4VmFiRUVWczhublhtbDZMcldtRm9sUV9uUTZyYXluRTk0cHZRNVRWM1FwcDR4Ync?oc=5" target="_blank" rel="noopener">인터넷우체국 해킹에 등기우편 고객정보 11만3천여 명 유출… 전체 피해 규모 더 커질 듯</a></h3>
+                      <span class="feed-src">탐사일보</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 00:02</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ETGV5RjZOaGgtWWdwbjdYMGlVZkl5aDlLa28xM1EyWGtDeEFNYnhNb283d3RJNGVBSTQ0M05SakIxZTl0TENXTWxObEREUU50RnhIWXJpaTVWMG8?oc=5" target="_blank" rel="noopener">한전 개인정보 유출…주민번호·계좌·카드번호 암호화 무용지물</a></h3>
+                      <span class="feed-src">위메이크뉴스</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 00:00</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyZUpWeU5VMjdxSUVIWDV2M0ZOdnVDdXhnYUxnaFJkbWZndzZiYkwzNk5NdnFMOWhfeGFuc3NfMDJFVUJEeHZ6cTE3VlllOEJPX0tJMEUyYjlKbzM0?oc=5" target="_blank" rel="noopener">인터넷우체국 11만명 개인정보 유출</a></h3>
+                      <span class="feed-src">아시아뉴스통신</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/28 22:21</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE14NURPbl9MUmltQ0QxNGxwSy02M2ppd3c2MVVVaWFuYVNoZlV6cjdYVkRvUVpRWUotMXdjaVdFOEpxWFlrb052a0h6Z2RfMkI1?oc=5" target="_blank" rel="noopener">비트코인 채굴장도 해킹 표적…1000곳 이상 피해</a></h3>
+                      <span class="feed-src">블루밍비트</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/28 06:10</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE9jemw2aW04N1dfZHZaTlFTUFJhZURYanRSNHFxZVpRSWdoUEhJWHdGN2xRamNnNDVLT05PM2RQTDJlY1VmLXdqcnVpOWxDOFNrdEswcTltTE0xU1RvWi1fZng3REc0RWtpeVFWM3NXZ2NuaUdu0gF0QVVfeXFMTXJHaXJRd1RRYUIzTkdLU2xDTEstV05CYkR6M0l4a1Y5U1JZcG1rczVodTVBUnZheFV1emg3VVItUkNqakxXYVZaQlBmOXVfeXNPdXJiek5SOWJvMGhuX0tTSTBTNFQ2eGRodk0yM2I3ZXltTE0?oc=5" target="_blank" rel="noopener">'방공레이더 지휘통제' 미 공군 핵심 시스템까지 해킹에 뚫렸다</a></h3>
+                      <span class="feed-src">MBC 뉴스</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/27 22:13</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNQnlvem1VaXBOaFA0dnpjbUE5X1plYTVDMTVHUW5oNkpYbW1uT2twMkVFczZvWXJibDFIQ0loem1WcnNZdTVLTkdiOHFJeG5VejRLOEFrOGlGbHYzUWE1b2s5VDIwemE3dDF0VjBjTjhJd1pmUnVoUFMzLWkwNHNNSHFoQQ?oc=5" target="_blank" rel="noopener">랜섬웨어 그룹 The Gentlemen, Infflux를 공격했다고 주장</a></h3>
+                      <span class="feed-src">Korben</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/25 23:06</span>
+                      <h3><a href="https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years" target="_blank" rel="noopener">AI가 보안업계가 수년간 안고 산 문제들을 드러내고 있다</a></h3>
+                      <span class="feed-orig">AI Is Exposing Problems Security Has Lived With for Years</span>
+                      <p class="feed-sum">인공지능이 보안업계가 수년간 방치해 온 구조적 문제들을 수면 위로 끌어올리고 있다는 분석.</p>
+                      <span class="feed-src">Dark Reading</span>
+                    </article>
                     <article class="feed-item">
                       <span class="feed-time">11/28 23:08</span>
                       <h3><a href="https://securityboulevard.com/2026/11/daily-ot-security-news-november-28-2026/" target="_blank" rel="noopener">일일 OT 보안 뉴스: 2026년 11월 28일</a></h3>
@@ -25248,9 +25380,9 @@
       <!-- ===================== 3. 지표 요약 ===================== -->
       <div class="stats" aria-label="지표 요약">
         <div class="stat"><b>19</b><span>핵심 이슈 — 진행 중인 대형 사건</span></div>
-        <div class="stat"><b>3155</b><span>국내 동향 — 11/16~28 보도</span></div>
-        <div class="stat"><b>1188</b><span>해외 동향 — 11/16~28 보도</span></div>
-        <div class="stat"><b>272</b><span>CVE·취약점 — CVSS 9.0 이상 134건 포함</span></div>
+        <div class="stat"><b>3173</b><span>국내 동향 — 11/16~29 보도</span></div>
+        <div class="stat"><b>1193</b><span>해외 동향 — 11/16~29 보도</span></div>
+        <div class="stat"><b>273</b><span>CVE·취약점 — CVSS 9.0 이상 135건 포함</span></div>
         <div class="stat"><b>20</b><span>다크웹 유출 — 11/28 13:19 확인 기준 24시간 건수</span></div>
       </div>
 
@@ -26050,17 +26182,26 @@
       <section aria-labelledby="h-cve" id="sec-cve">
         <div class="sec-head">
           <h2 id="h-cve"><button class="sec-toggle" type="button" aria-expanded="false" aria-controls="body-cve"><span>CVE 목록</span><svg class="chev" viewBox="0 0 12 12" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h2>
-          <p>CVSS 9.0 이상 중심 · 272건 · 심각도 순 정렬 · 점수는 벤더·2차 출처 기준 · 점수 미표기 136건 포함</p>
+          <p>CVSS 9.0 이상 중심 · 273건 · 심각도 순 정렬 · 점수는 벤더·2차 출처 기준 · 점수 미표기 136건 포함</p>
         </div>
         <div class="sec-body collapsed" id="body-cve" hidden>
           <div class="sec-inner">
             <p class="note" style="margin:0 0 18px">Oracle 2026년 11월 Critical Patch Update는 총 640건의 CVE를 다룬다(Java4Shell 포함). 아래는 CVSS 9.0 이상 중 주요 항목이다. CVE-2026-131852(OwnTracks, CVSS 9.8 주장)는 NVD 상세 페이지에서 “CVE ID Not Found”로 확인돼 아직 NVD에 등재되지 않았으므로 목록에 넣지 않았다. CVE-2026-138005(TRENDnet TEW-751DR, CVSS 10.0)는 NVD 상세 페이지에 아직 미등재이나 CVE 레코드(cve.org)에서 11월 28일 자로 확인돼 목록에 포함했다.</p>
         <div class="seg" role="group" aria-label="CVE 필터">
-          <button data-filter="all" aria-pressed="true">전체 272건</button>
-          <button data-filter="new" aria-pressed="false">11/16~28 신규 보고</button>
+          <button data-filter="all" aria-pressed="true">전체 273건</button>
+          <button data-filter="new" aria-pressed="false">11/16~29 신규 보고</button>
           <button data-filter="kev" aria-pressed="false">CISA KEV 등재</button>
         </div>
         <div class="cve-list" id="cveList">
+          <article class="cve-row" data-kind="new">
+            <div class="score crit">10<small>CVSS</small></div>
+            <div class="cve-main">
+              <h3><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138082" target="_blank" rel="noopener"><span class="mono">CVE-2026-138082</span></a> · Tenda AC10U</h3>
+              <span class="cve-orig">CVE-2026-138082 (CVSS 10.0) — A vulnerability has been found in Tenda AC10U 15.03.06.48_multi_TDE01. This vulnerability affects the function ate_ifconfig_set of the file /bin/httpd</span>
+              <p>Tenda AC10U 공유기의 /bin/httpd 내 ate_ifconfig_set 함수에서 발견된 CVSS 10.0 취약점.</p>
+            </div>
+            <div class="cve-tags"><span class="tag new">신규 · 11/29</span></div>
+          </article>
           <article class="cve-row" data-kind="new">
             <div class="score crit">10<small>CVSS</small></div>
             <div class="cve-main">
@@ -28262,14 +28403,86 @@
       <section aria-labelledby="h-trends" id="sec-trends">
         <div class="sec-head">
           <h2 id="h-trends"><button class="sec-toggle" type="button" aria-expanded="false" aria-controls="body-trends"><span>국내·해외 동향</span><svg class="chev" viewBox="0 0 12 12" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h2>
-          <p>국내 3155건 · 해외 1188건 · 2026년 11월 16~28일 보도</p>
+          <p>국내 3173건 · 해외 1193건 · 2026년 11월 16~29일 보도</p>
         </div>
         <div class="sec-body collapsed" id="body-trends" hidden>
           <div class="sec-inner">
             <div class="news-grid">
           <div class="news-col">
             <h2 id="h-domestic">국내 동향</h2>
-                        <p class="col-note">3155건 · 2026년 11월 16~28일 보도</p>
+                        <p class="col-note">3173건 · 2026년 11월 16~29일 보도</p>
+                        <article class="news-item">
+                          <h3><a href="https://www.yna.co.kr/view/AKR20261127145800017" target="_blank" rel="noopener">안티드론·도청탐지까지 시험장으로…AI 커닝에 보안업계 특수</a></h3>
+                          <span class="news-meta">연합뉴스 사회 · 2026-11-29</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE12UG1LS1poZ0tsRDdRZGZGZHNnVWd0allwRHJYWGJUNWxsajhFSGNkRDBySkNTT1ZYdUV5b0RXaEM1Y1NHaEdoX1NNMGNTVHFpQkNjdDlxbm1IUDd6UzYyNGFLSkU?oc=5" target="_blank" rel="noopener">기계 속도로 뚫는 中·北 해커…AI 도구 `아르텍스`로 중무장</a></h3>
+                          <span class="news-meta">디지털데일리 · 2026-11-29</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://www.dailysecu.com/news/articleView.html?idxno=209829" target="_blank" rel="noopener">[단독] 어린이 화상영어 나오나우 해킹…해커, 수업 예약 무단 취소하고 잔여 수업 횟수도 변경</a></h3>
+                          <span class="news-meta">Dailysecu · 2026-11-29</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://www.dailysecu.com/news/articleView.html?idxno=209828" target="_blank" rel="noopener">[단독] 교인 7만 명 규모 평강제일교회 해킹…개인정보·신앙·건강 민감정보까지 유출</a></h3>
+                          <span class="news-meta">Dailysecu · 2026-11-29</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://www.dailysecu.com/news/articleView.html?idxno=209827" target="_blank" rel="noopener">[단독] 한국도서관협회 홈페이지 해킹 정황…회원 개인정보 3,283건 유출 추정, CI까지 포함</a></h3>
+                          <span class="news-meta">Dailysecu · 2026-11-29</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://www.dailysecu.com/news/articleView.html?idxno=209826" target="_blank" rel="noopener">[단독] 삼프로TV 운영사, 석 달 만에 또 개인정보 유출…무단 접근 보름 뒤 확인</a></h3>
+                          <span class="news-meta">Dailysecu · 2026-11-29</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://www.dailysecu.com/news/articleView.html?idxno=209825" target="_blank" rel="noopener">[이슈] 행안부, 업무메일 300여 계정 해킹 당해…민원인도 유출 통지 받았나</a></h3>
+                          <span class="news-meta">Dailysecu · 2026-11-29</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://www.dailysecu.com/news/articleView.html?idxno=209824" target="_blank" rel="noopener">고고엑스 기업 물류 플랫폼서 고객사 담당자 정보 1,000여 건 유출</a></h3>
+                          <span class="news-meta">Dailysecu · 2026-11-29</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://www.dailysecu.com/news/articleView.html?idxno=209823" target="_blank" rel="noopener">용인 다보스병원 홈페이지 해킹…이용자 개인정보 조회·추출 정황 확인</a></h3>
+                          <span class="news-meta">Dailysecu · 2026-11-29</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMiSkFVX3lxTE9naWJBR1RzMml4S1RVMlR4Nm4wTWNPRVhwM0VwYXRnTEhaeDZCUzZEN1A2Y0pfZE10N0tjTktTaHlnTUUzX3dRelJn?oc=5" target="_blank" rel="noopener">클라우드 관리 허점이 국가 에너지망을 흔들었다 — 애저 취약점 사건의 실제 교훈</a></h3>
+                          <span class="news-meta">얼리어답터뉴스 · 2026-11-29</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GajB4bTFyWndlZEE4QWZERFl3Q2FKNDl6NzBZeXU2UjVQRExjQWFENnlWSnkweGtNNko1ejljSFVSbjJLLTE3c3RCb2c4QW5DTHo0?oc=5" target="_blank" rel="noopener">클라우드 관리 허점이 국가 에너지망을 흔들었다 — 애저 취약점 사건의 실제 교훈</a></h3>
+                          <span class="news-meta">유스연합 · 2026-11-29</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OT2FjNWRWMVRWZTNsME1DM3dEOEFTWG5ab285dHlYZmRXV2RHaTMwVzFUMkhGM3A4S1BvR0czbE1VdFNzVUJtZENFaS1mWkV3S2g0?oc=5" target="_blank" rel="noopener">관리 평면을 겨냥한 애저 취약점, 클라우드 비용 계산식을 바꾸다</a></h3>
+                          <span class="news-meta">유스연합 · 2026-11-29</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE4yUDFzY2MzcHFwZUthQW5EWEpEOGI3bWdZR2JiVGRaT3prRlFOZXQ3d3BLcVBQT3dfSGU4VmFiRUVWczhublhtbDZMcldtRm9sUV9uUTZyYXluRTk0cHZRNVRWM1FwcDR4Ync?oc=5" target="_blank" rel="noopener">인터넷우체국 해킹에 등기우편 고객정보 11만3천여 명 유출… 전체 피해 규모 더 커질 듯</a></h3>
+                          <span class="news-meta">탐사일보 · 2026-11-29</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ETGV5RjZOaGgtWWdwbjdYMGlVZkl5aDlLa28xM1EyWGtDeEFNYnhNb283d3RJNGVBSTQ0M05SakIxZTl0TENXTWxObEREUU50RnhIWXJpaTVWMG8?oc=5" target="_blank" rel="noopener">한전 개인정보 유출…주민번호·계좌·카드번호 암호화 무용지물</a></h3>
+                          <span class="news-meta">위메이크뉴스 · 2026-11-29</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyZUpWeU5VMjdxSUVIWDV2M0ZOdnVDdXhnYUxnaFJkbWZndzZiYkwzNk5NdnFMOWhfeGFuc3NfMDJFVUJEeHZ6cTE3VlllOEJPX0tJMEUyYjlKbzM0?oc=5" target="_blank" rel="noopener">인터넷우체국 11만명 개인정보 유출</a></h3>
+                          <span class="news-meta">아시아뉴스통신 · 2026-11-29</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE14NURPbl9MUmltQ0QxNGxwSy02M2ppd3c2MVVVaWFuYVNoZlV6cjdYVkRvUVpRWUotMXdjaVdFOEpxWFlrb052a0h6Z2RfMkI1?oc=5" target="_blank" rel="noopener">비트코인 채굴장도 해킹 표적…1000곳 이상 피해</a></h3>
+                          <span class="news-meta">블루밍비트 · 2026-11-28</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE9jemw2aW04N1dfZHZaTlFTUFJhZURYanRSNHFxZVpRSWdoUEhJWHdGN2xRamNnNDVLT05PM2RQTDJlY1VmLXdqcnVpOWxDOFNrdEswcTltTE0xU1RvWi1fZng3REc0RWtpeVFWM3NXZ2NuaUdu0gF0QVVfeXFMTXJHaXJRd1RRYUIzTkdLU2xDTEstV05CYkR6M0l4a1Y5U1JZcG1rczVodTVBUnZheFV1emg3VVItUkNqakxXYVZaQlBmOXVfeXNPdXJiek5SOWJvMGhuX0tTSTBTNFQ2eGRodk0yM2I3ZXltTE0?oc=5" target="_blank" rel="noopener">'방공레이더 지휘통제' 미 공군 핵심 시스템까지 해킹에 뚫렸다</a></h3>
+                          <span class="news-meta">MBC 뉴스 · 2026-11-28</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNQnlvem1VaXBOaFA0dnpjbUE5X1plYTVDMTVHUW5oNkpYbW1uT2twMkVFczZvWXJibDFIQ0loem1WcnNZdTVLTkdiOHFJeG5VejRLOEFrOGlGbHYzUWE1b2s5VDIwemE3dDF0VjBjTjhJd1pmUnVoUFMzLWkwNHNNSHFoQQ?oc=5" target="_blank" rel="noopener">랜섬웨어 그룹 The Gentlemen, Infflux를 공격했다고 주장</a></h3>
+                          <span class="news-meta">Korben · 2026-11-27</span>
+                        </article>
                         <article class="news-item">
                           <h3><a href="https://zdnet.co.kr/view/?no=20261128210217" target="_blank" rel="noopener">우길수 아톤 대표 "AI 해킹·양자 위협 시대, 금융보안 해법은 검증"</a></h3>
                           <span class="news-meta">ZDNet Korea · 2026-11-28</span>
@@ -40904,7 +41117,37 @@
 
           <div class="news-col">
             <h2 id="h-global">해외 동향</h2>
-                        <p class="col-note">1188건 · 2026년 11월 16~28일 보도</p>
+                        <p class="col-note">1193건 · 2026년 11월 16~29일 보도</p>
+                        <article class="news-item">
+                          <h3><a href="https://www.texascybersolutions.com/texas-cybersecurity-news/us-government-cyberattacks-november-2026/" target="_blank" rel="noopener">2026년 11월 미국 정부 사이버 공격: 공군·FBI·CIA·재무부</a></h3>
+                          <span class="news-orig">U.S. Government Cyberattacks in November 2026: Air Force, FBI, CIA and Treasury</span>
+                          <p class="news-sum">2026년 11월 미 공군·FBI·CIA·재무부를 노린 사이버 공격을 정리한 기사.</p>
+                          <span class="news-meta">Hacker News · 2026-11-29</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/" target="_blank" rel="noopener">칼리지보드, 무단 비밀번호 변경 뒤 데이터 유출 확인</a></h3>
+                          <span class="news-orig">College Board confirms data breach after unauthorized password changes</span>
+                          <p class="news-sum">미국 대학입시 주관 기관 칼리지보드가 무단 비밀번호 변경 이후 데이터 유출을 확인했다.</p>
+                          <span class="news-meta">BleepingComputer · 2026-11-29</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://securityboulevard.com/2026/11/from-zero-to-10k-the-solo-founder-ai-playbook-chapter-by-chapter/" target="_blank" rel="noopener">0에서 1만 달러까지: 1인 창업자 AI 플레이북</a></h3>
+                          <span class="news-orig">From Zero to $10K: The Solo Founder AI Playbook, Chapter by Chapter</span>
+                          <p class="news-sum">1인 창업자를 위한 AI 활용 플레이북 연재.</p>
+                          <span class="news-meta">Security Boulevard · 2026-11-29</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/" target="_blank" rel="noopener">Q-Dir·DesktopOK 윈도우 유틸리티 침해…Python RAT 유포에 악용</a></h3>
+                          <span class="news-orig">Q-Dir and DesktopOK Windows utilities compromised to push Python RAT</span>
+                          <p class="news-sum">인기 윈도우 유틸리티 Q-Dir와 DesktopOK가 침해돼 Python 원격제어 악성코드 유포에 악용됐다.</p>
+                          <span class="news-meta">BleepingComputer · 2026-11-29</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years" target="_blank" rel="noopener">AI가 보안업계가 수년간 안고 산 문제들을 드러내고 있다</a></h3>
+                          <span class="news-orig">AI Is Exposing Problems Security Has Lived With for Years</span>
+                          <p class="news-sum">인공지능이 보안업계가 수년간 방치해 온 구조적 문제들을 수면 위로 끌어올리고 있다는 분석.</p>
+                          <span class="news-meta">Dark Reading · 2026-11-25</span>
+                        </article>
                         <article class="news-item">
                           <h3><a href="https://securityboulevard.com/2026/11/daily-ot-security-news-november-28-2026/" target="_blank" rel="noopener">일일 OT 보안 뉴스: 2026년 11월 28일</a></h3>
                           <span class="news-orig">Daily OT Security News: November 28, 2026</span>
