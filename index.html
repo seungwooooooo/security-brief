@@ -244,16 +244,16 @@
           <li>인터넷우체국 해킹…하루 11만 명 개인정보 유출, 내일 유출 윤곽 발표</li>
           <li>다나와 해킹…서비스 순차 재개, 회원 개인정보 유출 확인</li>
           <li>평강제일교회 해킹…교인 민감정보까지 유출</li>
-          <li>순창군 군립도서관 해킹…개인정보 유출, 관리시스템 중단</li>
+          <li>신규 CVSS 10.0 CVE 3건…D-Link R95 2건·Databasement</li>
         </ul>
-        <p class="mast-meta">수집 기준 2026년 11월 29일 22:05 KST · 랜섬웨어 유출 현황은 11월 29일 22:05 KST 확인 · 모든 항목에 출처를 표기했습니다</p>
+        <p class="mast-meta">수집 기준 2026년 11월 29일 22:20 KST · 랜섬웨어 유출 현황은 11월 29일 22:05 KST 확인 · 모든 항목에 출처를 표기했습니다</p>
       </header>
 
       <!-- ===================== 1. 경고 배너 ===================== -->
       <div class="alert" role="alert">
         <div class="alert-head">
           <span class="alert-tag">긴급 경보</span>
-          <span class="alert-counts">이번 브리핑 KISA 보안공지 <b>30건</b> · CVE·취약점 <b>279건</b> (CVSS 9.0 이상 141건 포함)</span>
+          <span class="alert-counts">이번 브리핑 KISA 보안공지 <b>30건</b> · CVE·취약점 <b>282건</b> (CVSS 9.0 이상 144건 포함)</span>
         </div>
         <h2>Java4Shell — 인증 없는 원격 코드 실행 주장, KISA 패치 권고 발령</h2>
         <p><strong>Java4Shell</strong> — <strong class="mono">CVE-2026-114938</strong> (CVSS <strong>9.2</strong>, v4.0) — OpenJDK 17.0.6 이상, AVX-512 환경에서 사전 인증 없이 원격 코드 실행이 가능하다는 보고가 11월 17일 나왔고, KISA는 11월 18일 Oracle 보안 업데이트 권고를 게시했습니다. 단, 일부 분석가(Upwind·Equixly)는 실제 영향이 RCE가 아닌 JVM 충돌 수준일 수 있다고 반박하고 있어 <strong>주장이 엇갈리는 상태</strong>입니다. 같은 날 CISA KEV에는 Puppet Enterprise <span class="mono">CVE-2026-115731</span> (9.4)이 등재됐습니다(연방기관 적용 마감 12월 1일).</p>
@@ -263,11 +263,32 @@
       <section aria-labelledby="h-feed" id="sec-feed">
         <div class="sec-head">
           <h2 id="h-feed"><button class="sec-toggle" type="button" aria-expanded="true" aria-controls="body-feed"><span>실시간 뉴스</span><svg class="chev" viewBox="0 0 12 12" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h2>
-          <p>시간순 피드 · 4613건 · 시각은 각 매체 표기 기준(KST), 시각이 확인되지 않은 항목은 날짜만 표기</p>
+          <p>시간순 피드 · 4616건 · 시각은 각 매체 표기 기준(KST), 시각이 확인되지 않은 항목은 날짜만 표기</p>
         </div>
         <div class="sec-body" id="body-feed">
           <div class="sec-inner">
             <div class="feed">
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 22:17</span>
+                      <h3><span class="feed-tag hot">속보</span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138223" target="_blank" rel="noopener">David-Crty Databasement Toast.php toast 함수 취약점(CVE-2026-138223, CVSS 10.0)</a></h3>
+                      <span class="feed-orig">CVE-2026-138223 (CVSS 10.0) — A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the function toast of the file app/Traits/Toast.php of the comp</span>
+                      <p class="feed-sum">Databasement 1.7.12 이하 버전의 app/Traits/Toast.php 내 toast 함수에서 발견된 취약점.</p>
+                      <span class="feed-src">NVD</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 22:17</span>
+                      <h3><span class="feed-tag hot">속보</span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138225" target="_blank" rel="noopener">D-Link R95 SetQoSHostInfo 함수 취약점(CVE-2026-138225, CVSS 10.0)</a></h3>
+                      <span class="feed-orig">CVE-2026-138225 (CVSS 10.0) — A flaw has been found in D-Link R95 1.04B04Beta. Affected by this vulnerability is the function SetQoSHostInfo of the file /bin/ssi of the component DHMAPI SOAP</span>
+                      <p class="feed-sum">D-Link R95(1.04B04Beta)의 DHMAPI SOAP 컴포넌트 /bin/ssi 내 SetQoSHostInfo 함수에서 발견된 취약점.</p>
+                      <span class="feed-src">NVD</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 22:17</span>
+                      <h3><span class="feed-tag hot">속보</span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138226" target="_blank" rel="noopener">D-Link R95 SetSecureDNSSettings 함수 취약점(CVE-2026-138226, CVSS 10.0)</a></h3>
+                      <span class="feed-orig">CVE-2026-138226 (CVSS 10.0) — A vulnerability has been found in D-Link R95 1.04B04Beta. Affected by this issue is the function SetSecureDNSSettings of the file /bin/ssi of the component DHMA</span>
+                      <p class="feed-sum">D-Link R95(1.04B04Beta)의 DHMAPI SOAP 컴포넌트 /bin/ssi 내 SetSecureDNSSettings 함수에서 발견된 취약점.</p>
+                      <span class="feed-src">NVD</span>
+                    </article>
                     <article class="feed-item">
                       <span class="feed-time">11/27 11:19</span>
                       <h3><span class="feed-tag hot">속보</span><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE96WFJGMnUyTkdQbnBJVDRVUHVMZmNkdWFZUVJtSkFYamUtVGpNOEpDcV9xOUVETUc1ZExCaktISE81dnA4VGFhOV8waUFlTjNJZ1QwNFlfOXE4blBiWTFFSDd6aWJPZXNy?oc=5" target="_blank" rel="noopener">개인정보 유출신고 벌써 작년 2배 넘어…개보위, 긴급대응 돌입</a></h3>
@@ -25979,7 +26000,7 @@
         <div class="stat"><b>19</b><span>핵심 이슈 — 진행 중인 대형 사건</span></div>
         <div class="stat"><b>3264</b><span>국내 동향 — 11/16~29 보도</span></div>
         <div class="stat"><b>1204</b><span>해외 동향 — 11/16~29 보도</span></div>
-        <div class="stat"><b>279</b><span>CVE·취약점 — CVSS 9.0 이상 141건 포함</span></div>
+        <div class="stat"><b>282</b><span>CVE·취약점 — CVSS 9.0 이상 144건 포함</span></div>
         <div class="stat"><b>18</b><span>다크웹 유출 — 11/29 22:05 확인 기준 24시간 건수</span></div>
       </div>
 
@@ -26781,17 +26802,44 @@
       <section aria-labelledby="h-cve" id="sec-cve">
         <div class="sec-head">
           <h2 id="h-cve"><button class="sec-toggle" type="button" aria-expanded="false" aria-controls="body-cve"><span>CVE 목록</span><svg class="chev" viewBox="0 0 12 12" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h2>
-          <p>CVSS 9.0 이상 중심 · 279건 · 심각도 순 정렬 · 점수는 벤더·2차 출처 기준 · 점수 미표기 136건 포함</p>
+          <p>CVSS 9.0 이상 중심 · 282건 · 심각도 순 정렬 · 점수는 벤더·2차 출처 기준 · 점수 미표기 136건 포함</p>
         </div>
         <div class="sec-body collapsed" id="body-cve" hidden>
           <div class="sec-inner">
             <p class="note" style="margin:0 0 18px">Oracle 2026년 11월 Critical Patch Update는 총 640건의 CVE를 다룬다(Java4Shell 포함). 아래는 CVSS 9.0 이상 중 주요 항목이다. CVE-2026-131852(OwnTracks, CVSS 9.8 주장)는 NVD 상세 페이지에서 “CVE ID Not Found”로 확인돼 아직 NVD에 등재되지 않았으므로 목록에 넣지 않았다. CVE-2026-138005(TRENDnet TEW-751DR, CVSS 10.0)는 NVD 상세 페이지에 아직 미등재이나 CVE 레코드(cve.org)에서 11월 28일 자로 확인돼 목록에 포함했다.</p>
         <div class="seg" role="group" aria-label="CVE 필터">
-          <button data-filter="all" aria-pressed="true">전체 279건</button>
+          <button data-filter="all" aria-pressed="true">전체 282건</button>
           <button data-filter="new" aria-pressed="false">11/16~29 신규 보고</button>
           <button data-filter="kev" aria-pressed="false">CISA KEV 등재</button>
         </div>
         <div class="cve-list" id="cveList">
+          <article class="cve-row" data-kind="new">
+            <div class="score crit">10<small>CVSS</small></div>
+            <div class="cve-main">
+              <h3><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138223" target="_blank" rel="noopener">David-Crty Databasement Toast.php toast 함수 취약점(<span class="mono">CVE-2026-138223</span>, CVSS 10.0)</a></h3>
+              <span class="cve-orig">CVE-2026-138223 (CVSS 10.0) — A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the function toast of the file app/Traits/Toast.php of the comp</span>
+              <p>Databasement 1.7.12 이하 버전의 app/Traits/Toast.php 내 toast 함수에서 발견된 취약점.</p>
+            </div>
+            <div class="cve-tags"><span class="tag new">신규 · 11/29</span></div>
+          </article>
+          <article class="cve-row" data-kind="new">
+            <div class="score crit">10<small>CVSS</small></div>
+            <div class="cve-main">
+              <h3><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138225" target="_blank" rel="noopener">D-Link R95 SetQoSHostInfo 함수 취약점(<span class="mono">CVE-2026-138225</span>, CVSS 10.0)</a></h3>
+              <span class="cve-orig">CVE-2026-138225 (CVSS 10.0) — A flaw has been found in D-Link R95 1.04B04Beta. Affected by this vulnerability is the function SetQoSHostInfo of the file /bin/ssi of the component DHMAPI SOAP</span>
+              <p>D-Link R95(1.04B04Beta)의 DHMAPI SOAP 컴포넌트 /bin/ssi 내 SetQoSHostInfo 함수에서 발견된 취약점.</p>
+            </div>
+            <div class="cve-tags"><span class="tag new">신규 · 11/29</span></div>
+          </article>
+          <article class="cve-row" data-kind="new">
+            <div class="score crit">10<small>CVSS</small></div>
+            <div class="cve-main">
+              <h3><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138226" target="_blank" rel="noopener">D-Link R95 SetSecureDNSSettings 함수 취약점(<span class="mono">CVE-2026-138226</span>, CVSS 10.0)</a></h3>
+              <span class="cve-orig">CVE-2026-138226 (CVSS 10.0) — A vulnerability has been found in D-Link R95 1.04B04Beta. Affected by this issue is the function SetSecureDNSSettings of the file /bin/ssi of the component DHMA</span>
+              <p>D-Link R95(1.04B04Beta)의 DHMAPI SOAP 컴포넌트 /bin/ssi 내 SetSecureDNSSettings 함수에서 발견된 취약점.</p>
+            </div>
+            <div class="cve-tags"><span class="tag new">신규 · 11/29</span></div>
+          </article>
           <article class="cve-row" data-kind="new">
             <div class="score crit">10<small>CVSS</small></div>
             <div class="cve-main">
