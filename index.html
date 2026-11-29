@@ -239,21 +239,21 @@
         <ul class="mast-sub">
           <li>순창군 군립도서관 해킹…개인정보 유출, 관리시스템 중단</li>
           <li>다나와 해킹…주문내역·정산계좌·신분증 사본 유출 가능성</li>
-          <li>인터넷우체국 해킹…11만 명 개인정보 유출, 맞춤형 보이스피싱 우려</li>
+          <li>인터넷우체국 해킹…11만 명 개인정보 유출, '배달장소 변경' 악용 경로 모바일 차단…유출 규모 더 커질 듯</li>
           <li>삼성증권 개인정보 유출 3,927명 추가 확인…총 1만 명 넘어</li>
           <li>SAT 주관기관(College Board) 해킹…입시철 신규 계정 신청 중단</li>
-          <li>D-Link R15 CVSS 10.0 원격 명령 주입 취약점 공개…Tenda CVSS 10.0 3건 포함 공유기 취약점 잇따라</li>
+          <li>D-Link 공유기 취약점 잇따라…R15 CVSS 10.0, DIR-629 CVSS 9.9 원격 명령 주입, Tenda CVSS 10.0 3건</li>
           <li>행안부 업무메일 300여 계정 해킹…민원인 유출 통지 여부 논란</li>
           <li>국내 랜섬웨어 피해 폭증…해커들, 한국 주요 타깃 삼아</li>
         </ul>
-        <p class="mast-meta">수집 기준 2026년 11월 29일 15:05 KST · 랜섬웨어 유출 현황은 11월 29일 09:42 KST 확인 · 모든 항목에 출처를 표기했습니다</p>
+        <p class="mast-meta">수집 기준 2026년 11월 29일 15:25 KST · 랜섬웨어 유출 현황은 11월 29일 15:25 KST 확인 · 모든 항목에 출처를 표기했습니다</p>
       </header>
 
       <!-- ===================== 1. 경고 배너 ===================== -->
       <div class="alert" role="alert">
         <div class="alert-head">
           <span class="alert-tag">긴급 경보</span>
-          <span class="alert-counts">이번 브리핑 KISA 보안공지 <b>30건</b> · CVE·취약점 <b>277건</b> (CVSS 9.0 이상 139건 포함)</span>
+          <span class="alert-counts">이번 브리핑 KISA 보안공지 <b>30건</b> · CVE·취약점 <b>278건</b> (CVSS 9.0 이상 140건 포함)</span>
         </div>
         <h2>Java4Shell — 인증 없는 원격 코드 실행 주장, KISA 패치 권고 발령</h2>
         <p><strong>Java4Shell</strong> — <strong class="mono">CVE-2026-114938</strong> (CVSS <strong>9.2</strong>, v4.0) — OpenJDK 17.0.6 이상, AVX-512 환경에서 사전 인증 없이 원격 코드 실행이 가능하다는 보고가 11월 17일 나왔고, KISA는 11월 18일 Oracle 보안 업데이트 권고를 게시했습니다. 단, 일부 분석가(Upwind·Equixly)는 실제 영향이 RCE가 아닌 JVM 충돌 수준일 수 있다고 반박하고 있어 <strong>주장이 엇갈리는 상태</strong>입니다. 같은 날 CISA KEV에는 Puppet Enterprise <span class="mono">CVE-2026-115731</span> (9.4)이 등재됐습니다(연방기관 적용 마감 12월 1일).</p>
@@ -263,15 +263,32 @@
       <section aria-labelledby="h-feed" id="sec-feed">
         <div class="sec-head">
           <h2 id="h-feed"><button class="sec-toggle" type="button" aria-expanded="true" aria-controls="body-feed"><span>실시간 뉴스</span><svg class="chev" viewBox="0 0 12 12" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h2>
-          <p>시간순 피드 · 4556건 · 시각은 각 매체 표기 기준(KST), 시각이 확인되지 않은 항목은 날짜만 표기</p>
+          <p>시간순 피드 · 4559건 · 시각은 각 매체 표기 기준(KST), 시각이 확인되지 않은 항목은 날짜만 표기</p>
         </div>
         <div class="sec-body" id="body-feed">
           <div class="sec-inner">
             <div class="feed">
                     <article class="feed-item">
+                      <span class="feed-time">11/29 15:17</span>
+                      <h3><span class="feed-tag hot">속보</span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138199" target="_blank" rel="noopener">D-Link DIR-629 DHCP 서버 OS 명령 주입 취약점 (CVE-2026-138199, CVSS 9.9)</a></h3>
+                      <span class="feed-orig">CVE-2026-138199 (CVSS 9.9) — A vulnerability was found in D-Link DIR-629 1.03.B01 CN. This affects the function dhcps4start of the file /etc/services/DHCPS/dhcpserver.php of the component DHCP Server. The manipulation of the argument domain results in os command injection. The attack may be performed from remote. The exploit has been made public and could be used.</span>
+                      <p class="feed-sum">D-Link DIR-629 공유기 DHCP 서버의 domain 인자 조작으로 원격 OS 명령 주입이 가능하며 익스플로잇이 공개된 상태.</p>
+                      <span class="feed-src">NVD</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 14:58</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE5lLVh2cmd5Y2ZOY3c0QTdHUndCNzcwQjRxQXFjUzZUSEZIQW1tM3MxdTktRnJvbUNKNTltSlpzRnJOSFRHdElyWU95YmkwcHdwSHQ0eHoyMzNkX2dFc2JaTzk3cmxlZkxGeHJLb0k3eElGQQ?oc=5" target="_blank" rel="noopener">순창군립도서관 개인정보 유출 사고 대응 총력</a></h3>
+                      <span class="feed-src">웹이코노미</span>
+                    </article>
+                    <article class="feed-item">
                       <span class="feed-time">11/29 14:22</span>
                       <h3><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVhNYUhoRlRBSGRqVXBLNFpFekRPaVRIVjNmMDdmVlJrQmVLVlZlNVZRNkN1TTZja2h6cG9qUzhlZVg4OWhTXy0yaEMtckxURkFMTk1MN2hBR0FoQ1d3TDUtYnhLcDBEcHB3WVM1aHBUc3ZSVF9jX25nT3luaDFKSUl5MA?oc=5" target="_blank" rel="noopener">다나와 해킹으로 정보 유출…사흘 만에 PC 가격 조회만 재개</a></h3>
                       <span class="feed-src">조선일보</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 14:14</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxONlk4TF9Icm0wdTRtcDlfalNHZXY4aDJBQXJyeEVlX2QxRFBrXzFEaGpYa3ZHZGNhTVNRaDZqV2RrZTRuRlQwRmlncDM4eDR0Zjl5TzYwQzBURVhLZ2xsVnhQWkxLMndza1Ayd1ZETmluWnVMcnR4cW15cGpHcTNReA?oc=5" target="_blank" rel="noopener">우체국 해킹 통로 된 ‘배달장소 변경’ 모바일 차단…유출 규모 커질 듯</a></h3>
+                      <span class="feed-src">이데일리</span>
                     </article>
                     <article class="feed-item">
                       <span class="feed-time">11/29 14:18</span>
@@ -25672,10 +25689,10 @@
       <!-- ===================== 3. 지표 요약 ===================== -->
       <div class="stats" aria-label="지표 요약">
         <div class="stat"><b>19</b><span>핵심 이슈 — 진행 중인 대형 사건</span></div>
-        <div class="stat"><b>3223</b><span>국내 동향 — 11/16~29 보도</span></div>
+        <div class="stat"><b>3225</b><span>국내 동향 — 11/16~29 보도</span></div>
         <div class="stat"><b>1195</b><span>해외 동향 — 11/16~29 보도</span></div>
-        <div class="stat"><b>277</b><span>CVE·취약점 — CVSS 9.0 이상 139건 포함</span></div>
-        <div class="stat"><b>13</b><span>다크웹 유출 — 11/29 09:42 확인 기준 24시간 건수</span></div>
+        <div class="stat"><b>278</b><span>CVE·취약점 — CVSS 9.0 이상 140건 포함</span></div>
+        <div class="stat"><b>13</b><span>다크웹 유출 — 11/29 15:25 확인 기준 24시간 건수</span></div>
       </div>
 
       <!-- ===================== 4. 핵심 이슈 ===================== -->
@@ -26474,13 +26491,13 @@
       <section aria-labelledby="h-cve" id="sec-cve">
         <div class="sec-head">
           <h2 id="h-cve"><button class="sec-toggle" type="button" aria-expanded="false" aria-controls="body-cve"><span>CVE 목록</span><svg class="chev" viewBox="0 0 12 12" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h2>
-          <p>CVSS 9.0 이상 중심 · 277건 · 심각도 순 정렬 · 점수는 벤더·2차 출처 기준 · 점수 미표기 136건 포함</p>
+          <p>CVSS 9.0 이상 중심 · 278건 · 심각도 순 정렬 · 점수는 벤더·2차 출처 기준 · 점수 미표기 136건 포함</p>
         </div>
         <div class="sec-body collapsed" id="body-cve" hidden>
           <div class="sec-inner">
             <p class="note" style="margin:0 0 18px">Oracle 2026년 11월 Critical Patch Update는 총 640건의 CVE를 다룬다(Java4Shell 포함). 아래는 CVSS 9.0 이상 중 주요 항목이다. CVE-2026-131852(OwnTracks, CVSS 9.8 주장)는 NVD 상세 페이지에서 “CVE ID Not Found”로 확인돼 아직 NVD에 등재되지 않았으므로 목록에 넣지 않았다. CVE-2026-138005(TRENDnet TEW-751DR, CVSS 10.0)는 NVD 상세 페이지에 아직 미등재이나 CVE 레코드(cve.org)에서 11월 28일 자로 확인돼 목록에 포함했다.</p>
         <div class="seg" role="group" aria-label="CVE 필터">
-          <button data-filter="all" aria-pressed="true">전체 277건</button>
+          <button data-filter="all" aria-pressed="true">전체 278건</button>
           <button data-filter="new" aria-pressed="false">11/16~29 신규 보고</button>
           <button data-filter="kev" aria-pressed="false">CISA KEV 등재</button>
         </div>
@@ -26545,6 +26562,15 @@
               <h3><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138102" target="_blank" rel="noopener"><span class="mono">CVE-2026-138102</span></a> · D-Link DIR-620S</h3>
               <span class="cve-orig">CVE-2026-138102 (CVSS 9.9) — A security vulnerability has been detected in D-Link DIR-620S 4.0.2. This vulnerability affects unknown code of the file /usr/sbin/anweb of the component Diagno</span>
               <p>D-Link DIR-620S 4.0.2의 /usr/sbin/anweb 파일의 알 수 없는 코드에 영향을 미치는 CVSS 9.9 취약점.</p>
+            </div>
+            <div class="cve-tags"><span class="tag new">신규 · 11/29</span></div>
+          </article>
+          <article class="cve-row" data-kind="new">
+            <div class="score crit">9.9<small>CVSS</small></div>
+            <div class="cve-main">
+              <h3><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138199" target="_blank" rel="noopener">D-Link DIR-629 DHCP 서버 OS 명령 주입 취약점(<span class="mono">CVE-2026-138199</span>, CVSS 9.9)</a></h3>
+              <span class="cve-orig">CVE-2026-138199 (CVSS 9.9) — A vulnerability was found in D-Link DIR-629 1.03.B01 CN. This affects the function dhcps4start of the file /etc/services/DHCPS/dhcpserver.php of the component DHCP Server. The manipulation of the argument domain results in os command injection. The attack may be performed from remote. The exploit has been made public and could be used.</span>
+              <p>D-Link DIR-629 공유기 DHCP 서버의 domain 인자 조작으로 원격 OS 명령 주입이 가능하며 익스플로잇이 공개된 상태.</p>
             </div>
             <div class="cve-tags"><span class="tag new">신규 · 11/29</span></div>
           </article>
@@ -28731,14 +28757,22 @@
       <section aria-labelledby="h-trends" id="sec-trends">
         <div class="sec-head">
           <h2 id="h-trends"><button class="sec-toggle" type="button" aria-expanded="false" aria-controls="body-trends"><span>국내·해외 동향</span><svg class="chev" viewBox="0 0 12 12" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h2>
-          <p>국내 3223건 · 해외 1195건 · 2026년 11월 16~29일 보도</p>
+          <p>국내 3225건 · 해외 1195건 · 2026년 11월 16~29일 보도</p>
         </div>
         <div class="sec-body collapsed" id="body-trends" hidden>
           <div class="sec-inner">
             <div class="news-grid">
           <div class="news-col">
             <h2 id="h-domestic">국내 동향</h2>
-                        <p class="col-note">3223건 · 2026년 11월 16~29일 보도</p>
+                        <p class="col-note">3225건 · 2026년 11월 16~29일 보도</p>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE5lLVh2cmd5Y2ZOY3c0QTdHUndCNzcwQjRxQXFjUzZUSEZIQW1tM3MxdTktRnJvbUNKNTltSlpzRnJOSFRHdElyWU95YmkwcHdwSHQ0eHoyMzNkX2dFc2JaTzk3cmxlZkxGeHJLb0k3eElGQQ?oc=5" target="_blank" rel="noopener">순창군립도서관 개인정보 유출 사고 대응 총력</a></h3>
+                          <span class="news-meta">웹이코노미 · 2026-11-29</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxONlk4TF9Icm0wdTRtcDlfalNHZXY4aDJBQXJyeEVlX2QxRFBrXzFEaGpYa3ZHZGNhTVNRaDZqV2RrZTRuRlQwRmlncDM4eDR0Zjl5TzYwQzBURVhLZ2xsVnhQWkxLMndza1Ayd1ZETmluWnVMcnR4cW15cGpHcTNReA?oc=5" target="_blank" rel="noopener">우체국 해킹 통로 된 ‘배달장소 변경’ 모바일 차단…유출 규모 커질 듯</a></h3>
+                          <span class="news-meta">이데일리 · 2026-11-29</span>
+                        </article>
                         <article class="news-item">
                           <h3><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVhNYUhoRlRBSGRqVXBLNFpFekRPaVRIVjNmMDdmVlJrQmVLVlZlNVZRNkN1TTZja2h6cG9qUzhlZVg4OWhTXy0yaEMtckxURkFMTk1MN2hBR0FoQ1d3TDUtYnhLcDBEcHB3WVM1aHBUc3ZSVF9jX25nT3luaDFKSUl5MA?oc=5" target="_blank" rel="noopener">다나와 해킹으로 정보 유출…사흘 만에 PC 가격 조회만 재개</a></h3>
                           <span class="news-meta">조선일보 · 2026-11-29</span>
@@ -48829,7 +48863,7 @@
       <section aria-labelledby="h-leak" id="sec-leak">
         <div class="sec-head">
           <h2 id="h-leak"><button class="sec-toggle" type="button" aria-expanded="false" aria-controls="body-leak"><span>다크웹 유출</span><svg class="chev" viewBox="0 0 12 12" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h2>
-          <p>랜섬웨어 유출 사이트 최신 15건 · ransomware.live · 2026년 11월 29일 09:42 KST 확인 · 11월 28일 발견</p>
+          <p>랜섬웨어 유출 사이트 최신 15건 · ransomware.live · 2026년 11월 29일 15:25 KST 확인 · 11월 28일 발견</p>
         </div>
         <div class="sec-body collapsed" id="body-leak" hidden>
           <div class="sec-inner">
