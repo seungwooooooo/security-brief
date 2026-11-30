@@ -238,22 +238,22 @@
         <h1>오늘의 보안 브리핑</h1>
         <ul class="mast-sub">
           <li>한국거래소 해킹…상장공시시스템 악성코드 침투로 138명 개인정보 유출</li>
+          <li>금융투자협회에도 해킹 시도 확인…자본시장 해킹 확산</li>
+          <li>SAT 해킹·일본 개인정보 6억건 유출…AI 공격에 비상</li>
+          <li>D-Link 고위험 CVE 잇따라 — R95 CVSS 10.0에 이어 DMS-3130/DXS-3130 3건(CVSS 9.1~9.9) 추가 공개</li>
+          <li>공유기·웹캠 300만 대 동원 봇넷 4개 단속…미·캐나다·독일 공조</li>
           <li>개인정보 유출 신고 1년 새 2배 급증…정부, 공공·민간 긴급 보안점검 착수</li>
-          <li>개인정보 유출 신고 10개월 만에 1천건 돌파…한전 고객정보도 뚫려</li>
           <li>KT스카이라이프 고객 개인정보 7만건 유출…KT 해킹 해지 위약금 환급 신청 오늘 밤 마감</li>
           <li>단포스 CVSS 9.8 — 슈퍼마켓 냉동설비 제어기 취약점, 패치 아직 없어</li>
-          <li>CVE-2026-138355 CVSS 10.0 D-Link R95 OS 명령어 주입 등 신규 고위험 CVE</li>
-          <li>인터넷우체국·우정사업본부 해킹…고객 11만 명 개인정보 유출</li>
-          <li>한전 개인정보 152만 명 유출</li>
         </ul>
-        <p class="mast-meta">수집 기준 2026년 11월 30일 11:04 KST · 랜섬웨어 유출 현황은 11월 30일 확인 · 모든 항목에 출처를 표기했습니다</p>
+        <p class="mast-meta">수집 기준 2026년 11월 30일 11:19 KST · 랜섬웨어 유출 현황은 11월 30일 확인 · 모든 항목에 출처를 표기했습니다</p>
       </header>
 
       <!-- ===================== 1. 경고 배너 ===================== -->
       <div class="alert" role="alert">
         <div class="alert-head">
           <span class="alert-tag">긴급 경보</span>
-          <span class="alert-counts">이번 브리핑 KISA 보안공지 <b>30건</b> · CVE·취약점 <b>296건</b> (CVSS 9.0 이상 158건 포함)</span>
+          <span class="alert-counts">이번 브리핑 KISA 보안공지 <b>30건</b> · CVE·취약점 <b>299건</b> (CVSS 9.0 이상 161건 포함)</span>
         </div>
         <h2>Java4Shell — 인증 없는 원격 코드 실행 주장, KISA 패치 권고 발령</h2>
         <p><strong>Java4Shell</strong> — <strong class="mono">CVE-2026-114938</strong> (CVSS <strong>9.2</strong>, v4.0) — OpenJDK 17.0.6 이상, AVX-512 환경에서 사전 인증 없이 원격 코드 실행이 가능하다는 보고가 11월 17일 나왔고, KISA는 11월 18일 Oracle 보안 업데이트 권고를 게시했습니다. 단, 일부 분석가(Upwind·Equixly)는 실제 영향이 RCE가 아닌 JVM 충돌 수준일 수 있다고 반박하고 있어 <strong>주장이 엇갈리는 상태</strong>입니다. 같은 날 CISA KEV에는 Puppet Enterprise <span class="mono">CVE-2026-115731</span> (9.4)이 등재됐습니다(연방기관 적용 마감 12월 1일).</p>
@@ -263,11 +263,137 @@
       <section aria-labelledby="h-feed" id="sec-feed">
         <div class="sec-head">
           <h2 id="h-feed"><button class="sec-toggle" type="button" aria-expanded="true" aria-controls="body-feed"><span>실시간 뉴스</span><svg class="chev" viewBox="0 0 12 12" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h2>
-          <p>시간순 피드 · 4797건 · 시각은 각 매체 표기 기준(KST), 시각이 확인되지 않은 항목은 날짜만 표기</p>
+          <p>시간순 피드 · 4821건 · 시각은 각 매체 표기 기준(KST), 시각이 확인되지 않은 항목은 날짜만 표기</p>
         </div>
         <div class="sec-body" id="body-feed">
           <div class="sec-inner">
             <div class="feed">
+                    <article class="feed-item">
+                      <span class="feed-time">11/30 11:17</span>
+                      <h3><span class="feed-tag hot">속보</span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138356" target="_blank" rel="noopener">D-Link DMS-3130·DXS-3130 취약점(CVE-2026-138356, CVSS 9.1) — DataStore 파일 처리 결함</a></h3>
+                      <span class="feed-orig">CVE-2026-138356 (CVSS 9.1) — A vulnerability was found in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected is an unknown function of the file application/webroot/lua/DataStore/369_copyfile.</span>
+                      <p class="feed-sum">D-Link 관리형 스위치 DMS-3130·DXS-3130의 웹 파일 처리 기능에서 발견된 고위험 취약점.</p>
+                      <span class="feed-src">NVD</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/30 11:17</span>
+                      <h3><span class="feed-tag hot">속보</span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138357" target="_blank" rel="noopener">D-Link DMS-3130·DXS-3130 취약점(CVE-2026-138357, CVSS 9.9) — SSL 전역 설정 파일 결함</a></h3>
+                      <span class="feed-orig">CVE-2026-138357 (CVSS 9.9) — A vulnerability was determined in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected by this vulnerability is an unknown functionality of the file 898_ssl_global.</span>
+                      <p class="feed-sum">D-Link 관리형 스위치의 SSL 관련 파일 처리에서 발견된 치명적 수준의 취약점.</p>
+                      <span class="feed-src">NVD</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/30 11:17</span>
+                      <h3><span class="feed-tag hot">속보</span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138358" target="_blank" rel="noopener">D-Link DMS-3130·DXS-3130 취약점(CVE-2026-138358, CVSS 9.9) — Nuclias Manager 프로파일 가져오기 기능 결함</a></h3>
+                      <span class="feed-orig">CVE-2026-138358 (CVSS 9.9) — A vulnerability was identified in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected by this issue is the function http_import_nuclias_manager_profile of the file</span>
+                      <p class="feed-sum">D-Link 관리형 스위치의 Nuclias Manager 프로파일 가져오기 기능에서 발견된 치명적 수준의 취약점.</p>
+                      <span class="feed-src">NVD</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/30 11:13</span>
+                      <h3><a href="https://www.dailysecu.com/news/articleView.html?idxno=209838" target="_blank" rel="noopener">공유기·웹캠 등 300만 대가 디도스 공격에 동원…미·캐나다·독일, 봇넷 4개 단속</a></h3>
+                      <span class="feed-src">Dailysecu</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/30 11:12</span>
+                      <h3><a href="https://www.yna.co.kr/view/AKR20261130075900008" target="_blank" rel="noopener">금융투자협회에도 해킹 시도 확인…피해 여부 점검중</a></h3>
+                      <span class="feed-src">Yonhap news</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/30 11:03</span>
+                      <h3><a href="https://www.yna.co.kr/view/AKR20261130045653008" target="_blank" rel="noopener">한국거래소도 해킹당했다…138명 개인정보 유출(종합2보)</a></h3>
+                      <span class="feed-src">Yonhap news</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/30 06:00</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE84VGd6MG9VUW9lcXNHSVhpY2RnbU9SUlh0YVV0bWUyN2pxOXV1alotY1V5ekw3QXF1cGdmekJsUlhDZmhXN09GQ1dWVnY2TWlCdkJnbXJjbEo?oc=5" target="_blank" rel="noopener">北 해킹, AI 업고 진화⋯“서울대 의대 갈 인재 수백명 해커 육성”</a></h3>
+                      <span class="feed-src">국민일보</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/30 11:05</span>
+                      <h3><span class="feed-tag hot">속보</span><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFA0WjVMal9hYWs0MDJ0NkpnM3ViajNlSXI4RkJSQm1wbmx2d19oWFE4M3JRWkE4ajVVY3h1Sjh2VkltTWRvV050SkY1d2l3VzBkZ0lHY1RzSEYyRE1WZF9fM0tjSF9tbWFvZHhyRUhuckY1V2Y2bUHSAXtBVV95cUxQeE5QVk9WNGZKR2o3aEQ4WC1XcV9nRzhDa2xET2JrdnFUYXM0OENRdklOUmFDbEhXSzNkdWpjR202Q0Y3cFZFNzZIR0VxVmhnV3hMLUNqU0VYWUE2QmhSYlpWazl6aWVKUjN3a0hMUGVfSkFRQXBEWTUzcVE?oc=5" target="_blank" rel="noopener">'美수능' SAT 해킹·日 개인정보 6억건 유출…AI 공격에 비상 - 머니투데이</a></h3>
+                      <span class="feed-src">머니투데이</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/30 10:50</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFB0STZYclVPMHVybVdlMXJFUkNnN1NLbkpHVnZCQ0xURGRIZGQ0S19qZVpYZE5iOTJBamNsTlo0dnNPcnRPejFxaGhFdDlPTGFyZ1pOQzR0YlN1QjJWU01FSHR6djJuU1NISmFF?oc=5" target="_blank" rel="noopener">한국거래소 해킹…138명 개인정보 유출</a></h3>
+                      <span class="feed-src">애드뉴스인천</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/30 11:00</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5KbVNEYnhQMFNtOE55RHVNM0ExR0xLR2pMXzJES3lJQUpsV2FtNkU1VjB6Ukt4WTZ6M0RGVDI4NDVmVElZTW1Bd2J4VVBsYm5vY25tQmhHNzZxaGhudmtWMGtLX3loZi00YmFYRlRiSGowbG8?oc=5" target="_blank" rel="noopener">한국거래소도 해킹에 뚫렸다...악성코드로 138명 개인정보 유출</a></h3>
+                      <span class="feed-src">디지털투데이</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/30 11:14</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BU3pRb1gydGxRelFYMVFJc3BHbW5vRmFDRnEzbGo1NkJOWmFMQnhmd2tiX183LVNPXzRuOFRlRzBMY0FPZUttYUVSSFlhckt6YnhlUWhmcnZRUdIBWEFVX3lxTE1TT2l5OWFMcnhuMG5vTGdFa1I3WDd2d3VrRzh4bDR6S2ZQM1hDYkdJa3ZZc2NOYUNvYkdKa2NQWkdYai14YWVkc0lTSDNTTWttY05KbGh5RU8?oc=5" target="_blank" rel="noopener">잇단 해킹에 저축은행 해외 IP 접속 제한…보안 강화 속도</a></h3>
+                      <span class="feed-src">아주경제</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/29 11:15</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjc1lKc0FIdXRjdjU5dVV5NTV2c09JQmVrcDk3T2QwRzdhel9qeU1pUDJMbnVYSnlFbVhPeEpXYTRMS0pQYmsxZDN3d3lMSjgyTHRpUE14TEIzNkpFYzBSRzdKOA?oc=5" target="_blank" rel="noopener">자본시장 인프라까지 번진 해킹…한국거래소도 개인정보 유출</a></h3>
+                      <span class="feed-src">쿠키뉴스</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/30 11:09</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE0tQ0V1WDFEZVVjUmFUSWVKWEZQTURKV1BJS3NRYWMxTjB4bTcyZ1VBS2xmbVVUTVJBbU1nOXJHcUx5UlVaMm9iRlhzaU9sNS1aWkxOc29FT2IzdTdOT1owWTZvazNTZGtORnF3TQ?oc=5" target="_blank" rel="noopener">KT스카이라이프서 개인정보 유출…“출처 불분명 링크 누르지 말 것”</a></h3>
+                      <span class="feed-src">뉴시안</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/30 10:54</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZS0t1LWxhUlROSmpzTHZXcXJIZENySmtyNm0wWk9TTmFHNXpneG9XNzFWRDBUY1ZMb0ZTcVNfMnRwcU5GSEJPSjRaV2xGT3MxVXZZbGxYc2Z4OHhjWEJWTWtQTFRhQUttNWxXdkVQY9IBc0FVX3lxTE92RC1BQ3M5SlBLLWxLNFlBQ1hBVk9sR0dSUkd1VldOeDlQMjMtUnpvV20tLUZRMm1DQy1lbS1hUWdubWlyVjViQlZWYy1EUDEwRS1DdWhjTFBnUGVLZW5ZbzNrLXZlYlplTHE0M2MyQWxUV0k?oc=5" target="_blank" rel="noopener">한국거래소 공시시스템 뚫려…138명 개인정보 유출</a></h3>
+                      <span class="feed-src">시사저널</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/30 10:26</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Ta0ZCUVhlUS1MSFlKQkE1ZFcyVEkydk1aZkNtOERGRzhjd2EyUHozaUtmdkVaSFBtNUlTTm5zOXhiRDlvNGRlWlZOQUw?oc=5" target="_blank" rel="noopener">차규근 "한전 암호화 개인정보도 읽을 수 있는 상태로 유출"···개인정보위 조사</a></h3>
+                      <span class="feed-src">대구MBC</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/30 11:05</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HQXVkSEl1MmFBbTdFM3B3OUdKRFVFUUE4OFRDTWxrV3VObUdNWm13Z09zR3FMTkVfaU5mck96WS0zazg1dmRQRl9NeWdoUksxZW5CSVc1QzdpZHdVUGxsUkVGYk0?oc=5" target="_blank" rel="noopener">한국거래소, 상장공시시스템 개인정보 유출...138명 이름·직장 전화번호</a></h3>
+                      <span class="feed-src">매일일보</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/30 11:07</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE5uSzdweUZCdGMtOVZ2TUpuaEJfczR5YnJMdGV2NUEwMXhyVWxrcWZOc2tiTzA5b0FZX1ZQaVY2WXJlRXZ2RDdQbEVCZ3BrejJoVmt3STYwOXZTTlZwTDVCajZ6S0phajlTUGJiN2xLUlTSAXRBVV95cUxOM1ozdGo1S2JQRUR1bTJSb0otVlNqZ0NfMU45bjc4VWR6S1BibnozbGJnd3ktX2hwUFFIdEFFOUlJQzRLRUlDT0ZGbnBLVUZwb1Q2VFpvZU1uMWRDbl9TRF95eTFOT1duT2k5UGtJUHhsT1Nkbw?oc=5" target="_blank" rel="noopener">한국거래소도 뚫렸다…악성코드에 138명 개인정보 유출</a></h3>
+                      <span class="feed-src">포인트데일리</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/30 10:14</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE51T2padnhMZlFMNHpUajJ2d2ppS0ZDWTN1YUpKd0xpUXgxRkE2NXF4Sy1SYWk4MVY2UXB6dXVhUWpuTC1ZeGEyYU9VbGhWX1Nmek8zeC1wb2lIQ0lhaHBmNHgtQkpGNWVz?oc=5" target="_blank" rel="noopener">한국거래소 "상장공시시스템에 악성코드로 138명 개인정보 유출"</a></h3>
+                      <span class="feed-src">www.ebn.co.kr</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/30</span>
+                      <h3><a href="https://www.ransomware.live/" target="_blank" rel="noopener">NeedThese, incransom 랜섬웨어 유출 주장 신규 게재</a></h3>
+                      <span class="feed-src">ransomware.live</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/30</span>
+                      <h3><a href="https://www.ransomware.live/" target="_blank" rel="noopener">Koba Kensetsu Co., Ltd., incransom 랜섬웨어 유출 주장 신규 게재</a></h3>
+                      <span class="feed-src">ransomware.live</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/30</span>
+                      <h3><a href="https://www.ransomware.live/" target="_blank" rel="noopener">Myler &amp; Szczypka, incransom 랜섬웨어 유출 주장 신규 게재</a></h3>
+                      <span class="feed-src">ransomware.live</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/30</span>
+                      <h3><a href="https://www.ransomware.live/" target="_blank" rel="noopener">Sakurai Trading Co., Ltd., incransom 랜섬웨어 유출 주장 신규 게재</a></h3>
+                      <span class="feed-src">ransomware.live</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/30</span>
+                      <h3><a href="https://www.ransomware.live/" target="_blank" rel="noopener">Arrows Corporation Co., Ltd., incransom 랜섬웨어 유출 주장 신규 게재</a></h3>
+                      <span class="feed-src">ransomware.live</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/30</span>
+                      <h3><a href="https://www.ransomware.live/" target="_blank" rel="noopener">Foxconn, Whitearmor 랜섬웨어 유출 주장 신규 게재</a></h3>
+                      <span class="feed-src">ransomware.live</span>
+                    </article>
                     <article class="feed-item">
                       <span class="feed-time">11/30 10:49</span>
                       <h3><span class="feed-tag hot">속보</span><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE40cWhVNE83V1FaTnFERWxRaXJubkt4eTR4TU5EOE5Fd2lxT3JGb3BwQm1xZUlaNEVFbFVHM0tMVTY5TTU0WHlUbnZDdFFod200UDJyUTNuUktBZlVzOHZ6aE9nWW9JNFB2T1o2VjhVbEs?oc=5" target="_blank" rel="noopener">개인정보 유출 신고 1년 새 2배 급증…정부, 공공·민간 긴급 보안점검 착수</a></h3>
@@ -26973,9 +27099,9 @@
       <!-- ===================== 3. 지표 요약 ===================== -->
       <div class="stats" aria-label="지표 요약">
         <div class="stat"><b>18</b><span>핵심 이슈 — 진행 중인 대형 사건</span></div>
-        <div class="stat"><b>3410</b><span>국내 동향 — 11/16~30 보도</span></div>
+        <div class="stat"><b>3425</b><span>국내 동향 — 11/16~30 보도</span></div>
         <div class="stat"><b>1225</b><span>해외 동향 — 11/16~30 보도</span></div>
-        <div class="stat"><b>296</b><span>CVE·취약점 — CVSS 9.0 이상 158건 포함</span></div>
+        <div class="stat"><b>299</b><span>CVE·취약점 — CVSS 9.0 이상 161건 포함</span></div>
         <div class="stat"><b>24</b><span>다크웹 유출 — 11/29 23:24 확인 기준 24시간 건수</span></div>
       </div>
 
@@ -27732,17 +27858,44 @@
       <section aria-labelledby="h-cve" id="sec-cve">
         <div class="sec-head">
           <h2 id="h-cve"><button class="sec-toggle" type="button" aria-expanded="false" aria-controls="body-cve"><span>CVE 목록</span><svg class="chev" viewBox="0 0 12 12" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h2>
-          <p>CVSS 9.0 이상 중심 · 296건 · 심각도 순 정렬 · 점수는 벤더·2차 출처 기준 · 점수 미표기 136건 포함</p>
+          <p>CVSS 9.0 이상 중심 · 299건 · 심각도 순 정렬 · 점수는 벤더·2차 출처 기준 · 점수 미표기 136건 포함</p>
         </div>
         <div class="sec-body collapsed" id="body-cve" hidden>
           <div class="sec-inner">
             <p class="note" style="margin:0 0 18px">Oracle 2026년 11월 Critical Patch Update는 총 640건의 CVE를 다룬다(Java4Shell 포함). 아래는 CVSS 9.0 이상 중 주요 항목이다. CVE-2026-131852(OwnTracks, CVSS 9.8 주장)는 NVD 상세 페이지에서 “CVE ID Not Found”로 확인돼 아직 NVD에 등재되지 않았으므로 목록에 넣지 않았다. CVE-2026-138005(TRENDnet TEW-751DR, CVSS 10.0)는 NVD 상세 페이지에 아직 미등재이나 CVE 레코드(cve.org)에서 11월 28일 자로 확인돼 목록에 포함했다.</p>
         <div class="seg" role="group" aria-label="CVE 필터">
-          <button data-filter="all" aria-pressed="true">전체 296건</button>
+          <button data-filter="all" aria-pressed="true">전체 299건</button>
           <button data-filter="new" aria-pressed="false">11/16~30 신규 보고</button>
           <button data-filter="kev" aria-pressed="false">CISA KEV 등재</button>
         </div>
         <div class="cve-list" id="cveList">
+          <article class="cve-row" data-kind="new">
+            <div class="score crit">9.9<small>CVSS</small></div>
+            <div class="cve-main">
+              <h3><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138357" target="_blank" rel="noopener">D-Link DMS-3130·DXS-3130 취약점(CVE-2026-138357, CVSS 9.9) — SSL 전역 설정 파일 결함</a></h3>
+              <span class="cve-orig">CVE-2026-138357 (CVSS 9.9) — A vulnerability was determined in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected by this vulnerability is an unknown functionality of the file 898_ssl_global.</span>
+              <p>D-Link 관리형 스위치의 SSL 관련 파일 처리에서 발견된 치명적 수준의 취약점.</p>
+            </div>
+            <div class="cve-tags"><span class="tag new">신규 · 11/30</span></div>
+          </article>
+          <article class="cve-row" data-kind="new">
+            <div class="score crit">9.9<small>CVSS</small></div>
+            <div class="cve-main">
+              <h3><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138358" target="_blank" rel="noopener">D-Link DMS-3130·DXS-3130 취약점(CVE-2026-138358, CVSS 9.9) — Nuclias Manager 프로파일 가져오기 기능 결함</a></h3>
+              <span class="cve-orig">CVE-2026-138358 (CVSS 9.9) — A vulnerability was identified in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected by this issue is the function http_import_nuclias_manager_profile of the file</span>
+              <p>D-Link 관리형 스위치의 Nuclias Manager 프로파일 가져오기 기능에서 발견된 치명적 수준의 취약점.</p>
+            </div>
+            <div class="cve-tags"><span class="tag new">신규 · 11/30</span></div>
+          </article>
+          <article class="cve-row" data-kind="new">
+            <div class="score crit">9.1<small>CVSS</small></div>
+            <div class="cve-main">
+              <h3><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138356" target="_blank" rel="noopener">D-Link DMS-3130·DXS-3130 취약점(CVE-2026-138356, CVSS 9.1) — DataStore 파일 처리 결함</a></h3>
+              <span class="cve-orig">CVE-2026-138356 (CVSS 9.1) — A vulnerability was found in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected is an unknown function of the file application/webroot/lua/DataStore/369_copyfile.</span>
+              <p>D-Link 관리형 스위치 DMS-3130·DXS-3130의 웹 파일 처리 기능에서 발견된 고위험 취약점.</p>
+            </div>
+            <div class="cve-tags"><span class="tag new">신규 · 11/30</span></div>
+          </article>
           <article class="cve-row" data-kind="new">
             <div class="score crit">10<small>CVSS</small></div>
             <div class="cve-main">
@@ -30160,14 +30313,74 @@
       <section aria-labelledby="h-trends" id="sec-trends">
         <div class="sec-head">
           <h2 id="h-trends"><button class="sec-toggle" type="button" aria-expanded="false" aria-controls="body-trends"><span>국내·해외 동향</span><svg class="chev" viewBox="0 0 12 12" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h2>
-          <p>국내 3410건 · 해외 1225건 · 2026년 11월 16~30일 보도</p>
+          <p>국내 3425건 · 해외 1225건 · 2026년 11월 16~30일 보도</p>
         </div>
         <div class="sec-body collapsed" id="body-trends" hidden>
           <div class="sec-inner">
             <div class="news-grid">
           <div class="news-col">
             <h2 id="h-domestic">국내 동향</h2>
-                        <p class="col-note">3410건 · 2026년 11월 16~30일 보도</p>
+                        <p class="col-note">3425건 · 2026년 11월 16~30일 보도</p>
+                        <article class="news-item">
+                          <h3><a href="https://www.dailysecu.com/news/articleView.html?idxno=209838" target="_blank" rel="noopener">공유기·웹캠 등 300만 대가 디도스 공격에 동원…미·캐나다·독일, 봇넷 4개 단속</a></h3>
+                          <span class="news-meta">Dailysecu · 2026-11-30</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://www.yna.co.kr/view/AKR20261130075900008" target="_blank" rel="noopener">금융투자협회에도 해킹 시도 확인…피해 여부 점검중</a></h3>
+                          <span class="news-meta">Yonhap news · 2026-11-30</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://www.yna.co.kr/view/AKR20261130045653008" target="_blank" rel="noopener">한국거래소도 해킹당했다…138명 개인정보 유출(종합2보)</a></h3>
+                          <span class="news-meta">Yonhap news · 2026-11-30</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE84VGd6MG9VUW9lcXNHSVhpY2RnbU9SUlh0YVV0bWUyN2pxOXV1alotY1V5ekw3QXF1cGdmekJsUlhDZmhXN09GQ1dWVnY2TWlCdkJnbXJjbEo?oc=5" target="_blank" rel="noopener">北 해킹, AI 업고 진화⋯“서울대 의대 갈 인재 수백명 해커 육성”</a></h3>
+                          <span class="news-meta">국민일보 · 2026-11-30</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFA0WjVMal9hYWs0MDJ0NkpnM3ViajNlSXI4RkJSQm1wbmx2d19oWFE4M3JRWkE4ajVVY3h1Sjh2VkltTWRvV050SkY1d2l3VzBkZ0lHY1RzSEYyRE1WZF9fM0tjSF9tbWFvZHhyRUhuckY1V2Y2bUHSAXtBVV95cUxQeE5QVk9WNGZKR2o3aEQ4WC1XcV9nRzhDa2xET2JrdnFUYXM0OENRdklOUmFDbEhXSzNkdWpjR202Q0Y3cFZFNzZIR0VxVmhnV3hMLUNqU0VYWUE2QmhSYlpWazl6aWVKUjN3a0hMUGVfSkFRQXBEWTUzcVE?oc=5" target="_blank" rel="noopener">'美수능' SAT 해킹·日 개인정보 6억건 유출…AI 공격에 비상 - 머니투데이</a></h3>
+                          <span class="news-meta">머니투데이 · 2026-11-30</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFB0STZYclVPMHVybVdlMXJFUkNnN1NLbkpHVnZCQ0xURGRIZGQ0S19qZVpYZE5iOTJBamNsTlo0dnNPcnRPejFxaGhFdDlPTGFyZ1pOQzR0YlN1QjJWU01FSHR6djJuU1NISmFF?oc=5" target="_blank" rel="noopener">한국거래소 해킹…138명 개인정보 유출</a></h3>
+                          <span class="news-meta">애드뉴스인천 · 2026-11-30</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5KbVNEYnhQMFNtOE55RHVNM0ExR0xLR2pMXzJES3lJQUpsV2FtNkU1VjB6Ukt4WTZ6M0RGVDI4NDVmVElZTW1Bd2J4VVBsYm5vY25tQmhHNzZxaGhudmtWMGtLX3loZi00YmFYRlRiSGowbG8?oc=5" target="_blank" rel="noopener">한국거래소도 해킹에 뚫렸다...악성코드로 138명 개인정보 유출</a></h3>
+                          <span class="news-meta">디지털투데이 · 2026-11-30</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BU3pRb1gydGxRelFYMVFJc3BHbW5vRmFDRnEzbGo1NkJOWmFMQnhmd2tiX183LVNPXzRuOFRlRzBMY0FPZUttYUVSSFlhckt6YnhlUWhmcnZRUdIBWEFVX3lxTE1TT2l5OWFMcnhuMG5vTGdFa1I3WDd2d3VrRzh4bDR6S2ZQM1hDYkdJa3ZZc2NOYUNvYkdKa2NQWkdYai14YWVkc0lTSDNTTWttY05KbGh5RU8?oc=5" target="_blank" rel="noopener">잇단 해킹에 저축은행 해외 IP 접속 제한…보안 강화 속도</a></h3>
+                          <span class="news-meta">아주경제 · 2026-11-30</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjc1lKc0FIdXRjdjU5dVV5NTV2c09JQmVrcDk3T2QwRzdhel9qeU1pUDJMbnVYSnlFbVhPeEpXYTRMS0pQYmsxZDN3d3lMSjgyTHRpUE14TEIzNkpFYzBSRzdKOA?oc=5" target="_blank" rel="noopener">자본시장 인프라까지 번진 해킹…한국거래소도 개인정보 유출</a></h3>
+                          <span class="news-meta">쿠키뉴스 · 2026-11-29</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE0tQ0V1WDFEZVVjUmFUSWVKWEZQTURKV1BJS3NRYWMxTjB4bTcyZ1VBS2xmbVVUTVJBbU1nOXJHcUx5UlVaMm9iRlhzaU9sNS1aWkxOc29FT2IzdTdOT1owWTZvazNTZGtORnF3TQ?oc=5" target="_blank" rel="noopener">KT스카이라이프서 개인정보 유출…“출처 불분명 링크 누르지 말 것”</a></h3>
+                          <span class="news-meta">뉴시안 · 2026-11-30</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZS0t1LWxhUlROSmpzTHZXcXJIZENySmtyNm0wWk9TTmFHNXpneG9XNzFWRDBUY1ZMb0ZTcVNfMnRwcU5GSEJPSjRaV2xGT3MxVXZZbGxYc2Z4OHhjWEJWTWtQTFRhQUttNWxXdkVQY9IBc0FVX3lxTE92RC1BQ3M5SlBLLWxLNFlBQ1hBVk9sR0dSUkd1VldOeDlQMjMtUnpvV20tLUZRMm1DQy1lbS1hUWdubWlyVjViQlZWYy1EUDEwRS1DdWhjTFBnUGVLZW5ZbzNrLXZlYlplTHE0M2MyQWxUV0k?oc=5" target="_blank" rel="noopener">한국거래소 공시시스템 뚫려…138명 개인정보 유출</a></h3>
+                          <span class="news-meta">시사저널 · 2026-11-30</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Ta0ZCUVhlUS1MSFlKQkE1ZFcyVEkydk1aZkNtOERGRzhjd2EyUHozaUtmdkVaSFBtNUlTTm5zOXhiRDlvNGRlWlZOQUw?oc=5" target="_blank" rel="noopener">차규근 "한전 암호화 개인정보도 읽을 수 있는 상태로 유출"···개인정보위 조사</a></h3>
+                          <span class="news-meta">대구MBC · 2026-11-30</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HQXVkSEl1MmFBbTdFM3B3OUdKRFVFUUE4OFRDTWxrV3VObUdNWm13Z09zR3FMTkVfaU5mck96WS0zazg1dmRQRl9NeWdoUksxZW5CSVc1QzdpZHdVUGxsUkVGYk0?oc=5" target="_blank" rel="noopener">한국거래소, 상장공시시스템 개인정보 유출...138명 이름·직장 전화번호</a></h3>
+                          <span class="news-meta">매일일보 · 2026-11-30</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE5uSzdweUZCdGMtOVZ2TUpuaEJfczR5YnJMdGV2NUEwMXhyVWxrcWZOc2tiTzA5b0FZX1ZQaVY2WXJlRXZ2RDdQbEVCZ3BrejJoVmt3STYwOXZTTlZwTDVCajZ6S0phajlTUGJiN2xLUlTSAXRBVV95cUxOM1ozdGo1S2JQRUR1bTJSb0otVlNqZ0NfMU45bjc4VWR6S1BibnozbGJnd3ktX2hwUFFIdEFFOUlJQzRLRUlDT0ZGbnBLVUZwb1Q2VFpvZU1uMWRDbl9TRF95eTFOT1duT2k5UGtJUHhsT1Nkbw?oc=5" target="_blank" rel="noopener">한국거래소도 뚫렸다…악성코드에 138명 개인정보 유출</a></h3>
+                          <span class="news-meta">포인트데일리 · 2026-11-30</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE51T2padnhMZlFMNHpUajJ2d2ppS0ZDWTN1YUpKd0xpUXgxRkE2NXF4Sy1SYWk4MVY2UXB6dXVhUWpuTC1ZeGEyYU9VbGhWX1Nmek8zeC1wb2lIQ0lhaHBmNHgtQkpGNWVz?oc=5" target="_blank" rel="noopener">한국거래소 "상장공시시스템에 악성코드로 138명 개인정보 유출"</a></h3>
+                          <span class="news-meta">www.ebn.co.kr · 2026-11-30</span>
+                        </article>
                         <article class="news-item">
                           <h3><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvRHd3Qm1MRUdRRHZ6WWNVR01QTlN4cnZlVkc2Q01LelppTVpFNFNlaEI2YkdUNnVGeUpDMWZyYU02dGRYcDdDQVYwd3J6Vk1pcU1OZmZiWk15alpXLU1zN3FjTDlLd0No?oc=5" target="_blank" rel="noopener">한국거래소 상장공시시스템 해킹…138명 개인정보 유출</a></h3>
                           <span class="news-meta">한국NGO신문 · 2026-11-30</span>
@@ -51186,7 +51399,7 @@
       <section aria-labelledby="h-leak" id="sec-leak">
         <div class="sec-head">
           <h2 id="h-leak"><button class="sec-toggle" type="button" aria-expanded="false" aria-controls="body-leak"><span>다크웹 유출</span><svg class="chev" viewBox="0 0 12 12" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h2>
-          <p>랜섬웨어 유출 사이트 최신 20건 · ransomware.live · 2026년 11월 30일 확인 · 11월 29일 발견</p>
+          <p>랜섬웨어 유출 사이트 최신 26건 · ransomware.live · 2026년 11월 30일 확인 · 11월 30일 발견</p>
         </div>
         <div class="sec-body collapsed" id="body-leak" hidden>
           <div class="sec-inner">
@@ -51231,9 +51444,11 @@
         </div>
 
         <div class="seg" role="group" aria-label="국가별 필터">
-          <button data-cc="all" aria-pressed="true">전체 20건</button>
+          <button data-cc="all" aria-pressed="true">전체 26건</button>
           <button data-cc="KW" aria-pressed="false">쿠웨이트 1</button>
-          <button data-cc="US" aria-pressed="false">미국 5</button>
+          <button data-cc="US" aria-pressed="false">미국 7</button>
+          <button data-cc="JP" aria-pressed="false">일본 3</button>
+          <button data-cc="TW" aria-pressed="false">대만 1</button>
           <button data-cc="ES" aria-pressed="false">스페인 1</button>
           <button data-cc="MX" aria-pressed="false">멕시코 2</button>
           <button data-cc="GH" aria-pressed="false">가나 1</button>
@@ -51246,12 +51461,18 @@
           <button data-cc="IT" aria-pressed="false">이탈리아 1</button>
           <button data-cc="" aria-pressed="false">미상 3</button>
         </div>
-        <p class="note" style="margin:0 0 18px">최신 20건만 표시합니다(최근 24시간 전체 24건).</p>
+        <p class="note" style="margin:0 0 18px">최신 26건만 표시합니다(최근 24시간 전체 24건).</p>
         <table class="leak-table">
           <thead>
             <tr><th scope="col">피해 조직</th><th scope="col">분야</th><th scope="col">국가</th><th scope="col">랜섬웨어 그룹</th><th scope="col">발견일</th></tr>
           </thead>
           <tbody id="leakBody">
+            <tr data-cc="US"><td data-label="조직" class="victim"><a href="https://www.ransomware.live/" target="_blank" rel="noopener">NeedThese</a></td><td data-label="분야">기타</td><td data-label="국가" class="cc">US</td><td data-label="그룹" class="grp">incransom</td><td data-label="발견일" class="cc">11/30</td></tr>
+            <tr data-cc="JP"><td data-label="조직" class="victim"><a href="https://www.ransomware.live/" target="_blank" rel="noopener">Koba Kensetsu Co., Ltd.</a></td><td data-label="분야">기타</td><td data-label="국가" class="cc">JP</td><td data-label="그룹" class="grp">incransom</td><td data-label="발견일" class="cc">11/30</td></tr>
+            <tr data-cc="US"><td data-label="조직" class="victim"><a href="https://www.ransomware.live/" target="_blank" rel="noopener">Myler &amp; Szczypka</a></td><td data-label="분야">기타</td><td data-label="국가" class="cc">US</td><td data-label="그룹" class="grp">incransom</td><td data-label="발견일" class="cc">11/30</td></tr>
+            <tr data-cc="JP"><td data-label="조직" class="victim"><a href="https://www.ransomware.live/" target="_blank" rel="noopener">Sakurai Trading Co., Ltd.</a></td><td data-label="분야">기타</td><td data-label="국가" class="cc">JP</td><td data-label="그룹" class="grp">incransom</td><td data-label="발견일" class="cc">11/30</td></tr>
+            <tr data-cc="JP"><td data-label="조직" class="victim"><a href="https://www.ransomware.live/" target="_blank" rel="noopener">Arrows Corporation Co., Ltd.</a></td><td data-label="분야">기타</td><td data-label="국가" class="cc">JP</td><td data-label="그룹" class="grp">incransom</td><td data-label="발견일" class="cc">11/30</td></tr>
+            <tr data-cc="TW"><td data-label="조직" class="victim"><a href="https://www.ransomware.live/" target="_blank" rel="noopener">Foxconn</a></td><td data-label="분야">기타</td><td data-label="국가" class="cc">TW</td><td data-label="그룹" class="grp">Whitearmor</td><td data-label="발견일" class="cc">11/30</td></tr>
             <tr data-cc="KW"><td data-label="조직" class="victim"><a href="https://www.ransomware.live/" target="_blank" rel="noopener">www.laalaalkuwait.com</a></td><td data-label="분야">기타</td><td data-label="국가" class="cc">KW</td><td data-label="그룹" class="grp">Eclipse</td><td data-label="발견일" class="cc">11/29</td></tr>
             <tr data-cc="US"><td data-label="조직" class="victim"><a href="https://www.ransomware.live/" target="_blank" rel="noopener">High Rise Financial LLC</a></td><td data-label="분야">기타</td><td data-label="국가" class="cc">US</td><td data-label="그룹" class="grp">qilin</td><td data-label="발견일" class="cc">11/29</td></tr>
             <tr data-cc="ES"><td data-label="조직" class="victim"><a href="https://www.ransomware.live/" target="_blank" rel="noopener">Digital Software &amp; Solutions</a></td><td data-label="분야">기타</td><td data-label="국가" class="cc">ES</td><td data-label="그룹" class="grp">qilin</td><td data-label="발견일" class="cc">11/29</td></tr>
