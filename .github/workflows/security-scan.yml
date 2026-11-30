@@ -39,7 +39,7 @@ jobs:
           check() {
             local label="$1"
             local pattern="$2"
-            if git grep -En "$pattern" -- .; then
+            if git grep -lE "$pattern" -- . >/dev/null; then
               echo "::error::PII scan found $label"
               fail=1
             fi
@@ -48,9 +48,8 @@ jobs:
           check "Korean phone number" '01[016789]-[0-9]{3,4}-[0-9]{4}|02-[0-9]{3,4}-[0-9]{4}'
           check "resident-registration-number-style number" '[0-9]{6}-[0-9]{7}'
           # Commit author/committer emails must be GitHub noreply addresses.
-          if git log --format='%ae %ce' | grep -v 'users.noreply.github.com' | grep -q .; then
+          if ! git log --format='%ae%n%ce' | awk 'NF && $0 !~ /@users[.]noreply[.]github[.]com$/ {bad=1} END {exit bad}'; then
             echo "::error::PII scan found non-noreply commit email"
-            git log --format='%ae %ce' | grep -v 'users.noreply.github.com' | sort -u
             fail=1
           fi
           if [ "$fail" -ne 0 ]; then
