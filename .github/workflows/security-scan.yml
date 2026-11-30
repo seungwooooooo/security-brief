@@ -48,7 +48,11 @@ jobs:
           check "Korean phone number" '01[016789]-[0-9]{3,4}-[0-9]{4}|02-[0-9]{3,4}-[0-9]{4}'
           check "resident-registration-number-style number" '[0-9]{6}-[0-9]{7}'
           # Commit author/committer emails must be GitHub noreply addresses.
-          if ! git log --format='%ae%n%ce' | awk 'NF && $0 !~ /@users[.]noreply[.]github[.]com$/ {bad=1} END {exit bad}'; then
+          # GitHub itself commits its web-based operations (the pull request
+          # test merge, a merge or rebase performed in the UI) under its own
+          # machine account; that address is not a personal one, so it is
+          # allowed here while every human address is still reported.
+          if ! git log --format='%ae%n%ce' | awk 'NF && $0 !~ /@users[.]noreply[.]github[.]com$/ && $0 !~ /^noreply@github[.]com$/ {bad=1} END {exit bad}'; then
             echo "::error::PII scan found non-noreply commit email"
             fail=1
           fi
