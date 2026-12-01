@@ -237,27 +237,79 @@
         <p class="mast-date">2026년 12월 1일 화요일 · KST</p>
         <h1>오늘의 보안 브리핑</h1>
         <ul class="mast-sub">
-          <li>우체국 등기 개인정보 73만 명 유출…보이스피싱 등 2차 피해 우려</li>
+          <li>인터넷우체국 8일간 해킹…73만여 명 정보 유출, 표적 피싱 우려</li>
+          <li>금융권 연쇄 해킹…정보보호 예산 늘렸지만 해킹에 뚫려</li>
+          <li>FreeIPA·389 Directory Server 긴급 취약점 4건…CVSS 최고 9.8</li>
+          <li>새 Google Authenticator 업데이트, iOS 27 이용자 계정 접근 차단</li>
           <li>금투협·거래소 이어 에프앤가이드까지 해킹…AI 공격으로 개인정보 유출</li>
           <li>College Board·Turnitin 사이버보안 사고로 이용자 데이터 노출</li>
           <li>FBI·CIA 이어 美 공군까지 해킹…AI 공격·클라우드 보안에 비상</li>
-          <li>앤트로픽, 양자내성암호 취약점 발견…전문가 "당장 위협은 없어"</li>
-          <li>독일 BSI, 입증되지 않은 RSA-2048 해독 주장 검토</li>
           <li>안드로이드 사기 툴킷, 182개 은행을 겨냥</li>
-          <li>CISA, 에이전틱 공격 프레임워크 악용 방어 권고 발표</li>
         </ul>
-        <p class="mast-meta">수집 기준 2026년 12월 1일 07:53 KST · 랜섬웨어 유출 현황은 12월 1일 확인 · 모든 항목에 출처를 표기했습니다</p>
+        <p class="mast-meta">수집 기준 2026년 12월 1일 08:59 KST · 랜섬웨어 유출 현황은 12월 1일 확인 · 모든 항목에 출처를 표기했습니다</p>
       </header>
 
       <!-- ===================== 2. 실시간 뉴스 ===================== -->
       <section aria-labelledby="h-feed" id="sec-feed">
         <div class="sec-head">
           <h2 id="h-feed"><button class="sec-toggle" type="button" aria-expanded="true" aria-controls="body-feed"><span>실시간 뉴스</span><svg class="chev" viewBox="0 0 12 12" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h2>
-          <p>시간순 피드 · 5342건 · 시각은 각 매체 표기 기준(KST), 시각이 확인되지 않은 항목은 날짜만 표기</p>
+          <p>시간순 피드 · 5357건 · 시각은 각 매체 표기 기준(KST), 시각이 확인되지 않은 항목은 날짜만 표기</p>
         </div>
         <div class="sec-body" id="body-feed">
           <div class="sec-inner">
             <div class="feed">
+                    <article class="feed-item">
+                      <span class="feed-time">12/01 08:46</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE1MVUlHdXJHSTB0b29xWFdra0ZDZ1NyVGpZM1VYOEp6Q0V2SjNFRkZJeFJ3RzYyUm80V2dFNC1zd250RG1FSFBhOVhTejZ2S0VQMXdjMjBIQk1vNENkamtvb3o3UVVlYWZNczFOUEl3?oc=5" target="_blank" rel="noopener">인터넷우체국 8일간 해킹에 73만여 명 정보 유출…표적 피싱 우려</a></h3>
+                      <span class="feed-src">알파경제</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">12/01 08:26</span>
+                      <h3><a href="https://github.com/advisories/GHSA-hrpp-p4fc-wwf8" target="_blank" rel="noopener">GHSA-hrpp-p4fc-wwf8 — Traefik: ForwardAuth 인증 서버 연결 재사용으로 클라이언트 간 NTLM/Negotiate 사칭 가능</a></h3>
+                      <span class="feed-orig">GHSA-hrpp-p4fc-wwf8 — Traefik: ForwardAuth authentication-server connection reuse allows cross-client NTLM/Negotiate impersonation</span>
+                      <p class="feed-sum">Traefik ForwardAuth에서 인증 서버 연결을 재사용해 다른 클라이언트의 NTLM/Negotiate 인증을 사칭할 수 있는 취약점이 발견됐다.</p>
+                      <span class="feed-src">GitHub Advisories</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">12/01 08:17</span>
+                      <h3><span class="feed-tag hot">BREAKING</span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107934" target="_blank" rel="noopener">CVE-2026-107934 (CVSS 9.1) — FreeIPA 권한 상승 취약점…호스트에서 도메인 관리자 권한 탈취 가능</a></h3>
+                      <span class="feed-orig">CVE-2026-107934 (CVSS 9.1) — A privilege escalation from host to domain admin vulnerability was found in the FreeIPA project. The krbPrincipalMatch matching rule used to enforce Kerberos principal name uniqueness does not perform RFC 4517 insignificant-space normalization, allowing a user who controls a service principal (such as an enrolled host) to create a principal whose krbCanonicalName, krbPrincipalName, or ipaKrbPrincipalAlias differs from a protected name (e.g. admin@REALM) only by leading, trailing, or duplicated whitespace. Uniqueness enforcement treats this as a different name and permits the write, while the KDC, the native LDAP attribute comparison, and the SASL-to-DN identity map all treat the whitespace as insignificant and resolve the padded name to the real privileged principal. This allows an attacker to obtain a Kerberos ticket for the impersonated identity, leading to full administrative access over the realm.</span>
+                      <p class="feed-sum">Kerberos 주체 이름 고유성 검증의 공백 정규화 누락으로 서비스 주체를 조종하는 공격자가 관리자 계정을 사칭해 도메인 전체 관리 권한을 얻을 수 있다.</p>
+                      <span class="feed-src">NVD</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">12/01 08:17</span>
+                      <h3><span class="feed-tag hot">BREAKING</span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-108122" target="_blank" rel="noopener">CVE-2026-108122 (CVSS 9.8) — FreeIPA, 예측 가능한 NT 해시로 비밀번호 없이 NTLM 인증 우회</a></h3>
+                      <span class="feed-orig">CVE-2026-108122 (CVSS 9.8) — A flaw was found in FreeIPA. When NT hash generation is disabled, the `ipaNTHash` attribute written on the next password change is a predictable all-zero value instead of being left unset. FreeIPA's Samba passdb backend accepts this value without validating its contents, allowing a remote attacker who knows a valid username to authenticate as that user via Samba NTLM pass-the-hash, without a password. On servers configured for Active Directory trust, this can allow impersonation of privileged accounts and unauthorized access to, or modification of, cross-forest trust configuration.</span>
+                      <p class="feed-sum">NT 해시 생성이 비활성화된 상태에서 다음 비밀번호 변경 시 기록되는 ipaNTHash가 예측 가능한 0 값으로 설정돼, 유효한 사용자명만 알면 비밀번호 없이 Samba NTLM 패스더해시 인증이 가능하다.</p>
+                      <span class="feed-src">NVD</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">12/01 08:17</span>
+                      <h3><span class="feed-tag hot">BREAKING</span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-115422" target="_blank" rel="noopener">CVE-2026-115422 (CVSS 9.8) — 389 Directory Server VLV 결함…속성 접근 통제 없이 LDAP 검색 필터 평가</a></h3>
+                      <span class="feed-orig">CVE-2026-115422 (CVSS 9.8) — A flaw was found in 389 Directory Server. The Virtual List View (VLV) candidate-list construction evaluates LDAP search filters without enforcing attribute acce</span>
+                      <p class="feed-sum">389 Directory Server의 가상 목록 보기(VLV) 후보 목록 생성 과정에서 LDAP 검색 필터를 속성 접근 통제 없이 평가하는 결함이 발견됐다.</p>
+                      <span class="feed-src">NVD</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">12/01 08:17</span>
+                      <h3><span class="feed-tag hot">BREAKING</span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-90958" target="_blank" rel="noopener">CVE-2026-90958 (CVSS 9.1) — FreeIPA, SMB/NTLM 인증 시 계정 잠금 우회로 무제한 비밀번호 추측 가능</a></h3>
+                      <span class="feed-orig">CVE-2026-90958 (CVSS 9.1) — A flaw was found in FreeIPA. When AD-trust/SMB support is enabled, SMB/NTLM authentication does not increment the account-lockout failure counter used by Kerberos authentication, allowing an attacker to make unlimited password-guessing attempts against an account over SMB without triggering the configured lockout policy.</span>
+                      <p class="feed-sum">AD 트러스트/SMB 지원 활성화 시 SMB/NTLM 인증이 계정 잠금 실패 횟수를 증가시키지 않아 잠금 정책 없이 무제한 비밀번호 추측이 가능하다.</p>
+                      <span class="feed-src">NVD</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">12/01 08:16</span>
+                      <h3><a href="https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/" target="_blank" rel="noopener">새 Google Authenticator 업데이트로 iOS 27 이용자 계정 접근 차단</a></h3>
+                      <span class="feed-orig">New Google Authenticator update locks iOS 27 users out of accounts</span>
+                      <p class="feed-sum">Google Authenticator의 새 업데이트로 iOS 27 이용자가 2단계 인증 코드에 접근하지 못해 계정에 로그인할 수 없게 됐다.</p>
+                      <span class="feed-src">BleepingComputer</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">12/01 08:00</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XeEFPTEV0SmNnV08yc0hDSHJMdnVnbTZEZXZJel91UG9LUElJcmhBSHE2d2V4TEVibDBnaHkwNlN5ZlhGcXM2bXFQdmhBczg5VHVWekdrUjlCdzJ1dEw2djN4N3pnNTdM?oc=5" target="_blank" rel="noopener">[취약점 쇼크①] PHP서 자바까지…AI가 무너뜨린 SW 방어선</a></h3>
+                      <span class="feed-src">아이티데일리</span>
+                    </article>
                                         <article class="feed-item">
                       <span class="feed-time">12/01 08:00</span>
                       <h3><a href="https://www.etnews.com/20261130000233" target="_blank" rel="noopener">'데이터 중심 보안' 급부상…이노테나, 폐쇄망 AI 문서 보안 강화 '속도'</a></h3>
@@ -275,10 +327,24 @@
                       <h3><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE43aVo4TUxVRnQxdUtkZ3V0blZWeFdOUE56QkVLV291TGE2VXRldno4dVRFc0ZObUNteW1JT3d2elhyM2N4dEEzQVluNlROZkJCeVhtSGhNd3R1eGlxMFFlYnhGbVFfdTdNYlE?oc=5" target="_blank" rel="noopener">앤트로픽, 양자내성암호 취약점 발견...전문가 "당장 위협은 없어"</a></h3>
                       <span class="feed-src">AI타임스</span>
                     </article>
+                    <article class="feed-item">
+                      <span class="feed-time">12/01 07:34</span>
+                      <h3><a href="https://arcticwolf.com/resources/datasheet/shadow-ai-discovery/" target="_blank" rel="noopener">섀도우 AI 탐색(Shadow AI Discovery)</a></h3>
+                      <span class="feed-orig">Shadow AI Discovery</span>
+                      <p class="feed-sum">Arctic Wolf의 섀도우 AI 탐색 기능 소개 자료다.</p>
+                      <span class="feed-src">Arctic Wolf</span>
+                    </article>
                                         <article class="feed-item">
                       <span class="feed-time">12/01 07:28</span>
                       <h3><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFTVdIekRLS1phVF9lYUZRTHFteUJNNmxrYTJkVzQ3akVIb1Y1bXlnQVlEZWZveGQwY2tMal9uVmhfMEpfb20tbFhrZE9aOHY0U2M1dk9OMElNTzdSa0HSAWNBVV95cUxPZVJORWwwaEFuODZ6XzdRbl92dHNpa3J3eUZJOUxHNnc4NklWa0Nia1ZCM2gzczVkUUcya3d1MDRsbkp2Ynl6TlB2NDVoVVNlMTJfUmY3VG1Pa05GOFNKT05mMFk?oc=5" target="_blank" rel="noopener">우체국 등기 개인정보 73만 명 유출…보이스피싱 등 2차 피해 우려</a></h3>
                       <span class="feed-src">채널A</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">12/01 07:25</span>
+                      <h3><a href="https://arcticwolf.com/resources/datasheet/identity-threat-detection-and-response-itdr/" target="_blank" rel="noopener">아이덴티티 위협 탐지 및 대응(ITDR)</a></h3>
+                      <span class="feed-orig">Identity Threat Detection and Response (ITDR)</span>
+                      <p class="feed-sum">Arctic Wolf의 아이덴티티 위협 탐지 및 대응(ITDR) 기능 소개 자료다.</p>
+                      <span class="feed-src">Arctic Wolf</span>
                     </article>
                     <article class="feed-item">
                       <span class="feed-time">12/01 07:09</span>
@@ -325,6 +391,11 @@
                       <span class="feed-orig">ThreatLabz 2026 Report: Routers, Cameras, and Decade-Old Bugs – Inside the 2026 IoT/OT Threat Increase</span>
                       <p class="feed-sum">2026년 IoT/OT 위협 증가의 배경으로 라우터·카메라와 오래된 취약점을 짚은 연례 보고서다.</p>
                       <span class="feed-src">Security Boulevard</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">12/01 06:10</span>
+                      <h3><a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ01PV1BmYVIzVEl6VnZtYlpDb2NMTzBvbEVneG5KOW1EQ3RRc0s0ZDIyNHRCalZiOVp4TTRldHlCMzkyTTBXeGk5NzhIdHhLeW1zZ2JCWS1Kb2RqMEh2dWZjZ3ZQTGRiVDFrSi1wTVZENlJvRWlzN2RoT0JjYlJxTjdnR1Rtd9IBmgFBVV95cUxPaGJreW5BcmZUZ3ZOd1Mwcnl4WHhJXzJWZ2JyU3E2U2ZQUXV5RE5nXzdwTzdoeDVIWkh4ZW5OWUFyT0g3VTBxcHg4T3NRRGtNVExiQUptOGgycktjM3JPaE1YRm1FZjNuZUR1RlBBN0Z2cjhWejlTWS1nZjlPVFFLMk1JbUlXZWE0SllvZXFRcGw4enozbkpsVUtR?oc=5" target="_blank" rel="noopener">최근 5년 정보보호 예산 평균 20억원씩 늘렸지만 해킹 뚫린 금융권</a></h3>
+                      <span class="feed-src">Chosunbiz</span>
                     </article>
 
                     <article class="feed-item">
@@ -647,6 +718,13 @@
                       <span class="feed-src">GitHub Advisories</span>
                     </article>
                     <article class="feed-item">
+                      <span class="feed-time">12/01 04:45</span>
+                      <h3><a href="https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/" target="_blank" rel="noopener">Ars가 찾은 최고의 블랙프라이데이 특가, 사이버 먼데이 업데이트</a></h3>
+                      <span class="feed-orig">The best Black Friday deals Ars could find, updated for Cyber Monday</span>
+                      <p class="feed-sum">Ars Technica가 선별한 블랙프라이데이 특가 정보를 사이버 먼데이 기준으로 업데이트했다.</p>
+                      <span class="feed-src">Ars Technica</span>
+                    </article>
+                    <article class="feed-item">
                       <span class="feed-time">12/01 04:36</span>
                       <h3><a href="https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell" target="_blank" rel="noopener">‘React2Keys’ 캠페인, React2Shell로 조직 자격증명 탈취</a></h3>
                       <span class="feed-orig">'React2Keys' Campaign Plunders Org Credentials via React2Shell</span>
@@ -891,6 +969,13 @@
                     </article>
 
                     <article class="feed-item">
+                      <span class="feed-time">12/01 01:00</span>
+                      <h3><a href="https://arcticwolf.com/resources/datasheet/arctic-wolf-managed-detection-and-response/" target="_blank" rel="noopener">Aurora® Arctic Wolf 관리형 탐지 및 대응</a></h3>
+                      <span class="feed-orig">Aurora® Arctic Wolf Managed Detection and Response</span>
+                      <p class="feed-sum">Arctic Wolf Aurora 관리형 탐지 및 대응 서비스 소개 자료다.</p>
+                      <span class="feed-src">Arctic Wolf</span>
+                    </article>
+                    <article class="feed-item">
                       <span class="feed-time">12/01 00:58</span>
                       <h3><a href="https://securityboulevard.com/2026/11/thales-expands-collaboration-with-aws-to-strengthen-cloud-security-and-ai-protection/" target="_blank" rel="noopener">Thales, 클라우드 보안·AI 보호 강화 위해 AWS와 협력 확대</a></h3>
                       <span class="feed-orig">Thales Expands Collaboration with AWS to Strengthen Cloud Security and AI Protection</span>
@@ -1077,6 +1162,13 @@
                     </article>
 
                     <article class="feed-item">
+                      <span class="feed-time">11/30 21:00</span>
+                      <h3><a href="https://arcticwolf.com/resources/datasheet/arctic-wolf-aurora-agentic-soc/" target="_blank" rel="noopener">Arctic Wolf Aurora® 에이전틱 SOC</a></h3>
+                      <span class="feed-orig">Arctic Wolf Aurora® Agentic SOC</span>
+                      <p class="feed-sum">Arctic Wolf Aurora 에이전틱 SOC 소개 자료다.</p>
+                      <span class="feed-src">Arctic Wolf</span>
+                    </article>
+                    <article class="feed-item">
                       <span class="feed-time">11/30 20:59</span>
                       <h3><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE8xY054aGIzY2RBXzF4MWJlMFRVdmJEMXp2TUd5YWEtZ1Rwam80OFF3ejJmMjBIbW81aFAwdW1Kd2ZyMnF4OEVReURXZVdJVE53b3BFQ1Y3Rk1Fa05rem0wMnRkV0hGM0tGeGNTM1prajl2RHhfV1U3MmxPejdUUQ?oc=5" target="_blank" rel="noopener">11만명 아닌 73만명…인터넷우체국 해킹 유출 규모 확대</a></h3>
                       <span class="feed-src">글로벌이코노믹</span>
@@ -1090,6 +1182,13 @@
                       <span class="feed-time">11/30 16:56</span>
                       <h3><a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE44eXdqX2dyeUpnYjZVNE5lUzdzUU84ODFNMVR3VkZJZ2ItV2VHbUNxY1M0YzJsR1VJcVJFeFNDUXNOUVZTY3ZwWnZ0dkdmT3RjTFlN0gFYQVVfeXFMTzJJTGo0UW5CMGFYWTlSUDEtYjVrdnJBNGxOTm1BZmV2eXI4U01LY1UtWDdDbEYzRVQyUldIYk82VHYzaDdsTzBJZjZHTnFrYUJoMVduVXNJTg?oc=5" target="_blank" rel="noopener">코인원도 개인정보 유출 가능성…고객센터 수탁업체 해킹</a></h3>
                       <span class="feed-src">SBS Biz</span>
+                    </article>
+                    <article class="feed-item">
+                      <span class="feed-time">11/30 15:00</span>
+                      <h3><a href="https://arcticwolf.com/resources/datasheet/arctic-wolf-data-exploration/" target="_blank" rel="noopener">Arctic Wolf 데이터 탐색기</a></h3>
+                      <span class="feed-orig">Arctic Wolf Data Explorer</span>
+                      <p class="feed-sum">Arctic Wolf 데이터 탐색 기능 소개 자료다.</p>
+                      <span class="feed-src">Arctic Wolf</span>
                     </article>
                     <article class="feed-item">
                       <span class="feed-time">11/30 09:00</span>
@@ -30000,9 +30099,9 @@
       <!-- ===================== 3. 지표 요약 ===================== -->
       <div class="stats" aria-label="지표 요약">
         <div class="stat"><b>12</b><span>핵심 이슈 — 진행 중인 대형 사건</span></div>
-        <div class="stat"><b>3784</b><span>국내 동향 — 11/16~12/01 보도</span></div>
-        <div class="stat"><b>1332</b><span>해외 동향 — 11/16~12/01 보도</span></div>
-        <div class="stat"><b>344</b><span>CVE·취약점 — CVSS 9.0 이상 175건 포함</span></div>
+        <div class="stat"><b>3787</b><span>국내 동향 — 11/16~12/01 보도</span></div>
+        <div class="stat"><b>1343</b><span>해외 동향 — 11/16~12/01 보도</span></div>
+        <div class="stat"><b>349</b><span>CVE·취약점 — CVSS 9.0 이상 179건 포함</span></div>
         <div class="stat"><b>50</b><span>다크웹 유출 — 11/30 확인 기준 24시간 건수</span></div>
       </div>
 
@@ -30010,7 +30109,7 @@
       <section aria-labelledby="h-incidents" id="sec-incidents">
         <div class="sec-head">
           <h2 id="h-incidents"><button class="sec-toggle" type="button" aria-expanded="true" aria-controls="body-incidents"><span>핵심 이슈</span><svg class="chev" viewBox="0 0 12 12" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h2>
-          <p>진행 중인 대형 사건 11건 · 탭을 눌러 사건별 현황을 확인하세요</p>
+          <p>진행 중인 대형 사건 12건 · 탭을 눌러 사건별 현황을 확인하세요</p>
         </div>
         <div class="sec-body" id="body-incidents">
           <div class="sec-inner">
@@ -30550,17 +30649,62 @@
       <section aria-labelledby="h-cve" id="sec-cve">
         <div class="sec-head">
           <h2 id="h-cve"><button class="sec-toggle" type="button" aria-expanded="false" aria-controls="body-cve"><span>CVE 목록</span><svg class="chev" viewBox="0 0 12 12" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h2>
-          <p>CVSS 9.0 이상 중심 · 344건 · 심각도 순 정렬 · 점수는 벤더·2차 출처 기준 · 점수 미표기 167건 포함</p>
+          <p>CVSS 9.0 이상 중심 · 349건 · 심각도 순 정렬 · 점수는 벤더·2차 출처 기준 · 점수 미표기 168건 포함</p>
         </div>
         <div class="sec-body collapsed" id="body-cve" hidden>
           <div class="sec-inner">
             <p class="note" style="margin:0 0 18px">Oracle 2026년 11월 Critical Patch Update는 총 640건의 CVE를 다룬다(Java4Shell 포함). 아래는 CVSS 9.0 이상 중 주요 항목이다. CVE-2026-131852(OwnTracks, CVSS 9.8 주장)는 NVD 상세 페이지에서 “CVE ID Not Found”로 확인돼 아직 NVD에 등재되지 않았으므로 목록에 넣지 않았다. CVE-2026-138005(TRENDnet TEW-751DR, CVSS 10.0)는 NVD 상세 페이지에 아직 미등재이나 CVE 레코드(cve.org)에서 11월 28일 자로 확인돼 목록에 포함했다.</p>
         <div class="seg" role="group" aria-label="CVE 필터">
-          <button data-filter="all" aria-pressed="true">전체 344건</button>
+          <button data-filter="all" aria-pressed="true">전체 349건</button>
           <button data-filter="new" aria-pressed="false">11/16~12/01 신규 보고</button>
           <button data-filter="kev" aria-pressed="false">CISA KEV 등재</button>
         </div>
         <div class="cve-list" id="cveList">
+          <article class="cve-row" data-kind="new">
+            <div class="score crit">9.8<small>CVSS</small></div>
+            <div class="cve-main">
+              <h3><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-108122" target="_blank" rel="noopener">CVE-2026-108122 (CVSS 9.8) — FreeIPA, 예측 가능한 NT 해시로 비밀번호 없이 NTLM 인증 우회</a></h3>
+              <span class="cve-orig">CVE-2026-108122 (CVSS 9.8) — A flaw was found in FreeIPA. When NT hash generation is disabled, the `ipaNTHash` attribute written on the next password change is a predictable all-zero value instead of being left unset. FreeIPA's Samba passdb backend accepts this value without validating its contents, allowing a remote attacker who knows a valid username to authenticate as that user via Samba NTLM pass-the-hash, without a password. On servers configured for Active Directory trust, this can allow impersonation of privileged accounts and unauthorized access to, or modification of, cross-forest trust configuration.</span>
+              <p>NT 해시 생성이 비활성화된 상태에서 다음 비밀번호 변경 시 기록되는 ipaNTHash가 예측 가능한 0 값으로 설정돼, 유효한 사용자명만 알면 비밀번호 없이 Samba NTLM 패스더해시 인증이 가능하다.</p>
+            </div>
+            <div class="cve-tags"><span class="tag new">신규 · 12/01</span></div>
+          </article>
+          <article class="cve-row" data-kind="new">
+            <div class="score crit">9.8<small>CVSS</small></div>
+            <div class="cve-main">
+              <h3><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-115422" target="_blank" rel="noopener">CVE-2026-115422 (CVSS 9.8) — 389 Directory Server VLV 결함…속성 접근 통제 없이 LDAP 검색 필터 평가</a></h3>
+              <span class="cve-orig">CVE-2026-115422 (CVSS 9.8) — A flaw was found in 389 Directory Server. The Virtual List View (VLV) candidate-list construction evaluates LDAP search filters without enforcing attribute acce</span>
+              <p>389 Directory Server의 가상 목록 보기(VLV) 후보 목록 생성 과정에서 LDAP 검색 필터를 속성 접근 통제 없이 평가하는 결함이 발견됐다.</p>
+            </div>
+            <div class="cve-tags"><span class="tag new">신규 · 12/01</span></div>
+          </article>
+          <article class="cve-row" data-kind="new">
+            <div class="score crit">9.1<small>CVSS</small></div>
+            <div class="cve-main">
+              <h3><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107934" target="_blank" rel="noopener">CVE-2026-107934 (CVSS 9.1) — FreeIPA 권한 상승 취약점…호스트에서 도메인 관리자 권한 탈취 가능</a></h3>
+              <span class="cve-orig">CVE-2026-107934 (CVSS 9.1) — A privilege escalation from host to domain admin vulnerability was found in the FreeIPA project. The krbPrincipalMatch matching rule used to enforce Kerberos principal name uniqueness does not perform RFC 4517 insignificant-space normalization, allowing a user who controls a service principal (such as an enrolled host) to create a principal whose krbCanonicalName, krbPrincipalName, or ipaKrbPrincipalAlias differs from a protected name (e.g. admin@REALM) only by leading, trailing, or duplicated whitespace. Uniqueness enforcement treats this as a different name and permits the write, while the KDC, the native LDAP attribute comparison, and the SASL-to-DN identity map all treat the whitespace as insignificant and resolve the padded name to the real privileged principal. This allows an attacker to obtain a Kerberos ticket for the impersonated identity, leading to full administrative access over the realm.</span>
+              <p>Kerberos 주체 이름 고유성 검증의 공백 정규화 누락으로 서비스 주체를 조종하는 공격자가 관리자 계정을 사칭해 도메인 전체 관리 권한을 얻을 수 있다.</p>
+            </div>
+            <div class="cve-tags"><span class="tag new">신규 · 12/01</span></div>
+          </article>
+          <article class="cve-row" data-kind="new">
+            <div class="score crit">9.1<small>CVSS</small></div>
+            <div class="cve-main">
+              <h3><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-90958" target="_blank" rel="noopener">CVE-2026-90958 (CVSS 9.1) — FreeIPA, SMB/NTLM 인증 시 계정 잠금 우회로 무제한 비밀번호 추측 가능</a></h3>
+              <span class="cve-orig">CVE-2026-90958 (CVSS 9.1) — A flaw was found in FreeIPA. When AD-trust/SMB support is enabled, SMB/NTLM authentication does not increment the account-lockout failure counter used by Kerberos authentication, allowing an attacker to make unlimited password-guessing attempts against an account over SMB without triggering the configured lockout policy.</span>
+              <p>AD 트러스트/SMB 지원 활성화 시 SMB/NTLM 인증이 계정 잠금 실패 횟수를 증가시키지 않아 잠금 정책 없이 무제한 비밀번호 추측이 가능하다.</p>
+            </div>
+            <div class="cve-tags"><span class="tag new">신규 · 12/01</span></div>
+          </article>
+          <article class="cve-row" data-kind="new">
+            <div class="score high">GHSA<small>GitHub Advisory</small></div>
+            <div class="cve-main">
+              <h3><a href="https://github.com/advisories/GHSA-hrpp-p4fc-wwf8" target="_blank" rel="noopener">GHSA-hrpp-p4fc-wwf8 — Traefik: ForwardAuth 인증 서버 연결 재사용으로 클라이언트 간 NTLM/Negotiate 사칭 가능</a></h3>
+              <span class="cve-orig">GHSA-hrpp-p4fc-wwf8 — Traefik: ForwardAuth authentication-server connection reuse allows cross-client NTLM/Negotiate impersonation</span>
+              <p>Traefik ForwardAuth에서 인증 서버 연결을 재사용해 다른 클라이언트의 NTLM/Negotiate 인증을 사칭할 수 있는 취약점이 발견됐다.</p>
+            </div>
+            <div class="cve-tags"><span class="tag new">신규 · 12/01</span></div>
+          </article>
           <article class="cve-row" data-kind="new">
             <div class="score crit">GHSA<small>GitHub Advisory</small></div>
             <div class="cve-main">
@@ -33390,14 +33534,26 @@
       <section aria-labelledby="h-trends" id="sec-trends">
         <div class="sec-head">
           <h2 id="h-trends"><button class="sec-toggle" type="button" aria-expanded="false" aria-controls="body-trends"><span>국내·해외 동향</span><svg class="chev" viewBox="0 0 12 12" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h2>
-          <p>국내 3784건 · 해외 1332건 · 2026년 11월 16일~12월 1일 보도</p>
+          <p>국내 3787건 · 해외 1343건 · 2026년 11월 16일~12월 1일 보도</p>
         </div>
         <div class="sec-body collapsed" id="body-trends" hidden>
           <div class="sec-inner">
             <div class="news-grid">
           <div class="news-col">
             <h2 id="h-domestic">국내 동향</h2>
-                                                <p class="col-note">3784건 · 2026년 11월 16일~12월 1일 보도</p>
+                                                <p class="col-note">3787건 · 2026년 11월 16일~12월 1일 보도</p>
+                                                <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE1MVUlHdXJHSTB0b29xWFdra0ZDZ1NyVGpZM1VYOEp6Q0V2SjNFRkZJeFJ3RzYyUm80V2dFNC1zd250RG1FSFBhOVhTejZ2S0VQMXdjMjBIQk1vNENkamtvb3o3UVVlYWZNczFOUEl3?oc=5" target="_blank" rel="noopener">인터넷우체국 8일간 해킹에 73만여 명 정보 유출…표적 피싱 우려</a></h3>
+                          <span class="news-meta">알파경제 · 2026-12-01</span>
+                        </article>
+                                                <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ01PV1BmYVIzVEl6VnZtYlpDb2NMTzBvbEVneG5KOW1EQ3RRc0s0ZDIyNHRCalZiOVp4TTRldHlCMzkyTTBXeGk5NzhIdHhLeW1zZ2JCWS1Kb2RqMEh2dWZjZ3ZQTGRiVDFrSi1wTVZENlJvRWlzN2RoT0JjYlJxTjdnR1Rtd9IBmgFBVV95cUxPaGJreW5BcmZUZ3ZOd1Mwcnl4WHhJXzJWZ2JyU3E2U2ZQUXV5RE5nXzdwTzdoeDVIWkh4ZW5OWUFyT0g3VTBxcHg4T3NRRGtNVExiQUptOGgycktjM3JPaE1YRm1FZjNuZUR1RlBBN0Z2cjhWejlTWS1nZjlPVFFLMk1JbUlXZWE0SllvZXFRcGw4enozbkpsVUtR?oc=5" target="_blank" rel="noopener">최근 5년 정보보호 예산 평균 20억원씩 늘렸지만 해킹 뚫린 금융권</a></h3>
+                          <span class="news-meta">Chosunbiz · 2026-12-01</span>
+                        </article>
+                                                <article class="news-item">
+                          <h3><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XeEFPTEV0SmNnV08yc0hDSHJMdnVnbTZEZXZJel91UG9LUElJcmhBSHE2d2V4TEVibDBnaHkwNlN5ZlhGcXM2bXFQdmhBczg5VHVWekdrUjlCdzJ1dEw2djN4N3pnNTdM?oc=5" target="_blank" rel="noopener">[취약점 쇼크①] PHP서 자바까지…AI가 무너뜨린 SW 방어선</a></h3>
+                          <span class="news-meta">아이티데일리 · 2026-12-01</span>
+                        </article>
                                                 <article class="news-item">
                           <h3><a href="https://www.etnews.com/20261130000233" target="_blank" rel="noopener">'데이터 중심 보안' 급부상…이노테나, 폐쇄망 AI 문서 보안 강화 '속도'</a></h3>
                           <span class="news-meta">etnews AI/SW · 2026-12-01</span>
@@ -48548,13 +48704,55 @@
 
           <div class="news-col">
             <h2 id="h-global">해외 동향</h2>
-                                                <p class="col-note">1332건 · 2026년 11월 16일~12월 1일 보도</p>
+                                                <p class="col-note">1343건 · 2026년 11월 16일~12월 1일 보도</p>
+                                                <article class="news-item">
+                          <h3><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107934" target="_blank" rel="noopener">CVE-2026-107934 (CVSS 9.1) — FreeIPA 권한 상승 취약점…호스트에서 도메인 관리자 권한 탈취 가능</a></h3>
+                          <span class="news-orig">CVE-2026-107934 (CVSS 9.1) — A privilege escalation from host to domain admin vulnerability was found in the FreeIPA project. The krbPrincipalMatch matching rule used to enforce Kerberos principal name uniqueness does not perform RFC 4517 insignificant-space normalization, allowing a user who controls a service principal (such as an enrolled host) to create a principal whose krbCanonicalName, krbPrincipalName, or ipaKrbPrincipalAlias differs from a protected name (e.g. admin@REALM) only by leading, trailing, or duplicated whitespace. Uniqueness enforcement treats this as a different name and permits the write, while the KDC, the native LDAP attribute comparison, and the SASL-to-DN identity map all treat the whitespace as insignificant and resolve the padded name to the real privileged principal. This allows an attacker to obtain a Kerberos ticket for the impersonated identity, leading to full administrative access over the realm.</span>
+                          <p class="news-sum">Kerberos 주체 이름 고유성 검증의 공백 정규화 누락으로 서비스 주체를 조종하는 공격자가 관리자 계정을 사칭해 도메인 전체 관리 권한을 얻을 수 있다.</p>
+                          <span class="news-meta">NVD · 2026-12-01</span>
+                        </article>
+                                                <article class="news-item">
+                          <h3><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-108122" target="_blank" rel="noopener">CVE-2026-108122 (CVSS 9.8) — FreeIPA, 예측 가능한 NT 해시로 비밀번호 없이 NTLM 인증 우회</a></h3>
+                          <span class="news-orig">CVE-2026-108122 (CVSS 9.8) — A flaw was found in FreeIPA. When NT hash generation is disabled, the `ipaNTHash` attribute written on the next password change is a predictable all-zero value instead of being left unset. FreeIPA's Samba passdb backend accepts this value without validating its contents, allowing a remote attacker who knows a valid username to authenticate as that user via Samba NTLM pass-the-hash, without a password. On servers configured for Active Directory trust, this can allow impersonation of privileged accounts and unauthorized access to, or modification of, cross-forest trust configuration.</span>
+                          <p class="news-sum">NT 해시 생성이 비활성화된 상태에서 다음 비밀번호 변경 시 기록되는 ipaNTHash가 예측 가능한 0 값으로 설정돼, 유효한 사용자명만 알면 비밀번호 없이 Samba NTLM 패스더해시 인증이 가능하다.</p>
+                          <span class="news-meta">NVD · 2026-12-01</span>
+                        </article>
+                                                <article class="news-item">
+                          <h3><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-115422" target="_blank" rel="noopener">CVE-2026-115422 (CVSS 9.8) — 389 Directory Server VLV 결함…속성 접근 통제 없이 LDAP 검색 필터 평가</a></h3>
+                          <span class="news-orig">CVE-2026-115422 (CVSS 9.8) — A flaw was found in 389 Directory Server. The Virtual List View (VLV) candidate-list construction evaluates LDAP search filters without enforcing attribute acce</span>
+                          <p class="news-sum">389 Directory Server의 가상 목록 보기(VLV) 후보 목록 생성 과정에서 LDAP 검색 필터를 속성 접근 통제 없이 평가하는 결함이 발견됐다.</p>
+                          <span class="news-meta">NVD · 2026-12-01</span>
+                        </article>
+                                                <article class="news-item">
+                          <h3><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-90958" target="_blank" rel="noopener">CVE-2026-90958 (CVSS 9.1) — FreeIPA, SMB/NTLM 인증 시 계정 잠금 우회로 무제한 비밀번호 추측 가능</a></h3>
+                          <span class="news-orig">CVE-2026-90958 (CVSS 9.1) — A flaw was found in FreeIPA. When AD-trust/SMB support is enabled, SMB/NTLM authentication does not increment the account-lockout failure counter used by Kerberos authentication, allowing an attacker to make unlimited password-guessing attempts against an account over SMB without triggering the configured lockout policy.</span>
+                          <p class="news-sum">AD 트러스트/SMB 지원 활성화 시 SMB/NTLM 인증이 계정 잠금 실패 횟수를 증가시키지 않아 잠금 정책 없이 무제한 비밀번호 추측이 가능하다.</p>
+                          <span class="news-meta">NVD · 2026-12-01</span>
+                        </article>
+                                                <article class="news-item">
+                          <h3><a href="https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/" target="_blank" rel="noopener">새 Google Authenticator 업데이트로 iOS 27 이용자 계정 접근 차단</a></h3>
+                          <span class="news-orig">New Google Authenticator update locks iOS 27 users out of accounts</span>
+                          <p class="news-sum">Google Authenticator의 새 업데이트로 iOS 27 이용자가 2단계 인증 코드에 접근하지 못해 계정에 로그인할 수 없게 됐다.</p>
+                          <span class="news-meta">BleepingComputer · 2026-12-01</span>
+                        </article>
                                                 <article class="news-item">
                           <h3><a href="https://www.cybersecuritydive.com/news/cybersecurity-incidents-college-board-turnitin-user-data/875935/" target="_blank" rel="noopener">사이버보안 사고로 College Board·Turnitin 이용자 데이터 노출</a></h3>
                           <span class="news-orig">Cybersecurity incidents expose College Board, Turnitin user data</span>
                           <p class="news-sum">College Board와 Turnitin에서 발생한 사이버보안 사고로 이용자 데이터가 노출됐다는 소식이다.</p>
                           <span class="news-meta">Cybersecurity Dive · 2026-12-01</span>
                         </article>
+                                                <article class="news-item">
+                          <h3><a href="https://arcticwolf.com/resources/datasheet/shadow-ai-discovery/" target="_blank" rel="noopener">섀도우 AI 탐색(Shadow AI Discovery)</a></h3>
+                          <span class="news-orig">Shadow AI Discovery</span>
+                          <p class="news-sum">Arctic Wolf의 섀도우 AI 탐색 기능 소개 자료다.</p>
+                          <span class="news-meta">Arctic Wolf · 2026-12-01</span>
+                                                </article>
+                                                <article class="news-item">
+                          <h3><a href="https://arcticwolf.com/resources/datasheet/identity-threat-detection-and-response-itdr/" target="_blank" rel="noopener">아이덴티티 위협 탐지 및 대응(ITDR)</a></h3>
+                          <span class="news-orig">Identity Threat Detection and Response (ITDR)</span>
+                          <p class="news-sum">Arctic Wolf의 아이덴티티 위협 탐지 및 대응(ITDR) 기능 소개 자료다.</p>
+                          <span class="news-meta">Arctic Wolf · 2026-12-01</span>
+                                                </article>
                                                 <article class="news-item">
                           <h3><a href="https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs" target="_blank" rel="noopener">안드로이드 사기 툴킷, 182개 은행을 겨냥</a></h3>
                           <span class="news-orig">Android Fraud Toolkit Puts 182 Banks in Crosshairs</span>
@@ -48644,6 +48842,12 @@
                           <span class="news-orig">German drugstore dm discloses Bazaarvoice customer data breach</span>
                           <p class="news-sum">독일 드러그스토어 dm이 공급업체 Bazaarvoice를 통한 고객 데이터 유출을 공개했다.</p>
                           <span class="news-meta">BleepingComputer · 2026-12-01</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/" target="_blank" rel="noopener">Ars가 찾은 최고의 블랙프라이데이 특가, 사이버 먼데이 업데이트</a></h3>
+                          <span class="news-orig">The best Black Friday deals Ars could find, updated for Cyber Monday</span>
+                          <p class="news-sum">Ars Technica가 선별한 블랙프라이데이 특가 정보를 사이버 먼데이 기준으로 업데이트했다.</p>
+                          <span class="news-meta">Ars Technica · 2026-12-01</span>
                         </article>
                         <article class="news-item">
                           <h3><a href="https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell" target="_blank" rel="noopener">‘React2Keys’ 캠페인, React2Shell로 조직 자격증명 탈취</a></h3>
@@ -48772,6 +48976,12 @@
                           <span class="news-meta">Aqua · 2026-12-01</span>
                         </article>
                         <article class="news-item">
+                          <h3><a href="https://arcticwolf.com/resources/datasheet/arctic-wolf-managed-detection-and-response/" target="_blank" rel="noopener">Aurora® Arctic Wolf 관리형 탐지 및 대응</a></h3>
+                          <span class="news-orig">Aurora® Arctic Wolf Managed Detection and Response</span>
+                          <p class="news-sum">Arctic Wolf Aurora 관리형 탐지 및 대응 서비스 소개 자료다.</p>
+                          <span class="news-meta">Arctic Wolf · 2026-12-01</span>
+                        </article>
+                        <article class="news-item">
                           <h3><a href="https://securityboulevard.com/2026/11/thales-expands-collaboration-with-aws-to-strengthen-cloud-security-and-ai-protection/" target="_blank" rel="noopener">Thales, 클라우드 보안·AI 보호 강화 위해 AWS와 협력 확대</a></h3>
                           <span class="news-orig">Thales Expands Collaboration with AWS to Strengthen Cloud Security and AI Protection</span>
                           <p class="news-sum">Thales가 클라우드 보안과 AI 보호 강화를 위해 AWS와의 협력을 확대했다.</p>
@@ -48866,6 +49076,18 @@
                           <span class="news-orig">Godfather Tech: One Android Toolkit, 182 Banks on the Menu</span>
                           <p class="news-sum">182개 은행을 노리는 안드로이드 악성코드 툴킷 Godfather Tech 분석.</p>
                           <span class="news-meta">Security Affairs · 2026-11-30</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://arcticwolf.com/resources/datasheet/arctic-wolf-aurora-agentic-soc/" target="_blank" rel="noopener">Arctic Wolf Aurora® 에이전틱 SOC</a></h3>
+                          <span class="news-orig">Arctic Wolf Aurora® Agentic SOC</span>
+                          <p class="news-sum">Arctic Wolf Aurora 에이전틱 SOC 소개 자료다.</p>
+                          <span class="news-meta">Arctic Wolf · 2026-11-30</span>
+                        </article>
+                        <article class="news-item">
+                          <h3><a href="https://arcticwolf.com/resources/datasheet/arctic-wolf-data-exploration/" target="_blank" rel="noopener">Arctic Wolf 데이터 탐색기</a></h3>
+                          <span class="news-orig">Arctic Wolf Data Explorer</span>
+                          <p class="news-sum">Arctic Wolf 데이터 탐색 기능 소개 자료다.</p>
+                          <span class="news-meta">Arctic Wolf · 2026-11-30</span>
                         </article>
                         <article class="news-item">
                           <h3><a href="https://www.recordedfuture.com/blog/digital-organizational-risk" target="_blank" rel="noopener">디지털 리스크가 조직 리스크가 될 때: 브랜드와 네트워크 인텔리전스 연결</a></h3>
