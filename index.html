@@ -238,26 +238,29 @@
         <h1>오늘의 보안 브리핑</h1>
         <ul class="mast-sub">
           <li>한국신용카드결제 해킹, 카드번호·환자정보 유출</li>
-          <li>외교부 영사안전콜센터 해킹, 상담관 등 210명 정보 유출</li>
+          <li>외교부 영사안전콜센터 해킹 210명·홈플러스 임직원 8,700명 정보 유출</li>
           <li>한전 해킹에 비공개 군사시설 자료 400여 건 유출</li>
-          <li>홈플러스 임직원 개인정보 8,700명 유출</li>
           <li>ServiceNow·iOS 제로데이 실제 악용, CISA KEV 등재</li>
           <li>Proxmox VE CVE-2026-158251, 네트워크 역할로 전 노드 root (CVSS 9.4)</li>
-          <li>Ivanti ITSM 클라우드, AI 자동공격에 서비스 중단</li>
-          <li>Sompo 2,760만 건·Yazio 2,650만 명 정보 유출</li>
+          <li>DNSSEC 결함으로 주요 DNS 리졸버가 위조 응답 인증</li>
+          <li>리눅스 커널 CVE 548건 하루 공개, 14년 된 메모리 읽기 취약점 포함</li>
+          <li>Redis, 탈취된 자격증명이 무단 접근에 사용됐음 확인</li>
         </ul>
-        <p class="mast-meta">최종 업데이트 2026년 12월 23일 21:50 KST · 랜섬웨어 유출 현황은 12월 22일 14:24 확인 · 모든 항목에 출처를 표기했습니다</p>
+        <p class="mast-meta">최종 업데이트 2026년 12월 23일 22:03 KST · 랜섬웨어 유출 현황은 12월 22일 14:24 확인 · 모든 항목에 출처를 표기했습니다</p>
       </header>
 
       <!-- ===================== 2. 실시간 뉴스 ===================== -->
       <section aria-labelledby="h-feed" id="sec-feed">
         <div class="sec-head">
           <h2 id="h-feed"><button class="sec-toggle" type="button" aria-expanded="true" aria-controls="body-feed"><span>실시간 뉴스</span><svg class="chev" viewBox="0 0 12 12" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h2>
-          <p>시간순 피드 · 17092건 · 시각은 각 매체 표기 기준(KST), 시각이 확인되지 않은 항목은 날짜만 표기</p>
+          <p>시간순 피드 · 17095건 · 시각은 각 매체 표기 기준(KST), 시각이 확인되지 않은 항목은 날짜만 표기</p>
         </div>
         <div class="sec-body" id="body-feed">
           <div class="sec-inner">
             <div class="feed">
+<article class="feed-item"><span class="feed-time">12/23 21:56</span><h3><a href="https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html" target="_blank" rel="noopener">DNSSEC 결함으로 공격자가 주요 DNS 리졸버를 속여 위조 응답을 인증하게 했다</a></h3><span class="feed-orig">DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers</span><p class="feed-sum">DNSSEC 결함을 이용해 주요 DNS 리졸버가 위조된 응답을 인증하도록 속일 수 있었다는 내용이다.</p><span class="feed-src">The Hacker News</span></article>
+<article class="feed-item"><span class="feed-time">12/23 21:16</span><h3><a href="https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html" target="_blank" rel="noopener">리눅스 커널 CVE 548건이 하루에 공개, 14년 된 로컬 커널 메모리 읽기 취약점이 대표적</a></h3><span class="feed-orig">548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability</span><p class="feed-sum">하루 동안 리눅스 커널 CVE 548건이 공개됐으며 14년 된 로컬 커널 메모리 읽기 취약점이 대표 사례로 꼽힌다.</p><span class="feed-src">The Hacker News</span></article>
+<article class="feed-item"><span class="feed-time">12/23 21:09</span><h3><a href="https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html" target="_blank" rel="noopener">Redis, 침해 이후 탈취된 자격증명이 무단 접근에 사용됐음을 확인</a></h3><span class="feed-orig">Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach</span><p class="feed-sum">Redis가 침해 이후 탈취된 자격증명이 무단 접근에 사용됐다고 확인했다는 내용이다.</p><span class="feed-src">The Hacker News</span></article>
 <article class="feed-item"><span class="feed-time">12/23 18:00</span><h3><span class="feed-tag hot">속보</span><a href="https://securityboulevard.com/2026/12/escape-research-found-a-network-only-role-in-proxmox-ve-could-get-root-on-every-node-its-now-cve-2026-158251/" target="_blank" rel="noopener">Escape Research, Proxmox VE 네트워크 전용 역할로 모든 노드 root 획득 가능 발견 — CVE-2026-158251 (CVSS 9.4 Critical)</a></h3><span class="feed-orig">Escape Research found a network-only role in Proxmox VE could get root on every node. It’s now CVE-2026-158251.</span><p class="feed-sum">Proxmox VE의 네트워크 전용 역할이 모든 노드에서 root 권한을 얻을 수 있는 취약점이 CVE-2026-158251로 지정됐다.</p><span class="feed-src">Security Boulevard</span></article>
 <article class="feed-item"><span class="feed-time">12/23 18:34</span><h3><span class="feed-tag hot">긴급</span><a href="https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/" target="_blank" rel="noopener">ServiceNow, 공격에 악용 중인 AI Platform 제로데이 경고</a></h3><span class="feed-orig">ServiceNow warns of AI Platform zero-day exploited in attacks</span><p class="feed-sum">ServiceNow가 실제 공격에 악용되고 있는 AI Platform 제로데이를 경고했다.</p><span class="feed-src">BleepingComputer</span></article>
 <article class="feed-item"><span class="feed-time">12/23 18:22</span><h3><span class="feed-tag hot">긴급</span><a href="https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/" target="_blank" rel="noopener">CISA, 제로데이로 악용 중인 ServiceNow 결함 긴급 패치 촉구</a></h3><span class="feed-orig">CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day</span><p class="feed-sum">CISA가 제로데이로 악용 중인 ServiceNow 결함에 대한 긴급 패치를 촉구했다.</p><span class="feed-src">SecurityWeek</span></article>
@@ -56599,7 +56602,7 @@
       <div class="stats" aria-label="지표 요약">
         <div class="stat"><b>18</b><span>핵심 이슈 — 진행 중인 대형 사건</span></div>
         <div class="stat"><b>11569</b><span>국내 동향 — 11/16~12/23 보도</span></div>
-        <div class="stat"><b>3882</b><span>해외 동향 — 11/16~12/23 보도</span></div>
+        <div class="stat"><b>3885</b><span>해외 동향 — 11/16~12/23 보도</span></div>
         <div class="stat"><b>1387</b><span>CVE·취약점 — CVSS 9.0 이상 594건 포함</span></div>
         <div class="stat"><b>32</b><span>다크웹 유출 — 최근 24시간(12/21~22 발견) 건수</span></div>
       </div>
@@ -63862,7 +63865,7 @@
       <section aria-labelledby="h-trends" id="sec-trends">
         <div class="sec-head">
           <h2 id="h-trends"><button class="sec-toggle" type="button" aria-expanded="false" aria-controls="body-trends"><span>국내·해외 동향</span><svg class="chev" viewBox="0 0 12 12" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h2>
-          <p>국내 11569건 · 해외 3882건 · 2026년 11월 16일~12월 23일 보도</p>
+          <p>국내 11569건 · 해외 3885건 · 2026년 11월 16일~12월 23일 보도</p>
         </div>
         <div class="sec-body collapsed" id="body-trends" hidden>
           <div class="sec-inner">
@@ -87548,12 +87551,15 @@
 
           <div class="news-col">
             <h2 id="h-global">해외 동향</h2>
-                                                <p class="col-note">3882건 · 2026년 11월 16일~12월 23일 보도</p>
+                                                <p class="col-note">3885건 · 2026년 11월 16일~12월 23일 보도</p>
+<article class="news-item"><h3><a href="https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html" target="_blank" rel="noopener">DNSSEC 결함으로 공격자가 주요 DNS 리졸버를 속여 위조 응답을 인증하게 했다</a></h3><span class="news-orig">DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers</span><p class="news-sum">DNSSEC 결함을 이용해 주요 DNS 리졸버가 위조된 응답을 인증하도록 속일 수 있었다는 내용이다.</p><span class="news-meta">The Hacker News · 2026-12-23 21:56</span></article>
 <article class="news-item"><h3><a href="https://databreaches.net/2026/12/23/cyberattack-leaves-servers-of-13-of-14-affected-institutions-non-functional-bangladesh-bank/" target="_blank" rel="noopener">사이버공격으로 피해 기관 14곳 중 13곳 서버 마비 — 방글라데시 중앙은행</a></h3><span class="news-orig">Cyberattack leaves servers of 13 of 14 affected institutions non-functional: Bangladesh Bank</span><p class="news-sum">방글라데시 중앙은행이 사이버공격으로 피해 기관 대부분 서버가 작동 불능 상태라고 밝혔다.</p><span class="news-meta">DataBreaches.Net · 2026-12-23 21:31</span></article>
 <article class="news-item"><h3><a href="https://databreaches.net/2026/12/23/allstate-cut-hundreds-of-tech-jobs-the-week-before-its-cyber-nightmare-began/" target="_blank" rel="noopener">Allstate, 사이버 악몽 시작 일주일 전 기술직 수백 명 감원</a></h3><span class="news-orig">Allstate cut hundreds of tech jobs the week before its cyber nightmare began</span><p class="news-sum">Allstate가 사이버 사고 직전 주에 기술직 수백 명을 감원한 사실이 보도됐다.</p><span class="news-meta">DataBreaches.Net · 2026-12-23 21:30</span></article>
 <article class="news-item"><h3><a href="https://databreaches.net/2026/12/23/cloudsek-allegedly-hit-by-cyberattack-whitearmor-hackers-claim-data-theft/" target="_blank" rel="noopener">CloudSEK 사이버공격 의혹, WhiteArmor 해커 그룹 데이터 탈취 주장</a></h3><span class="news-orig">CloudSEK allegedly hit by cyberattack, WhiteArmor hackers claim data theft</span><p class="news-sum">보안업체 CloudSEK가 공격을 받았고 WhiteArmor가 데이터 탈취를 주장하고 있다.</p><span class="news-meta">DataBreaches.Net · 2026-12-23 21:30</span></article>
 <article class="news-item"><h3><a href="https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/" target="_blank" rel="noopener">솜포재팬, 고객 기록 2,760만 건 잠재적 유출 경고</a></h3><span class="news-orig">Sompo Japan warns of potential data breach affecting 27.6 million customer records</span><p class="news-sum">솜포재팬이 2,760만 건의 고객 기록에 영향을 줄 수 있는 데이터 유출 가능성을 경고했다.</p><span class="news-meta">DataBreaches.Net · 2026-12-23 21:29</span></article>
 <article class="news-item"><h3><a href="https://databreaches.net/2026/12/23/kansas-governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack/" target="_blank" rel="noopener">캔자스 주지사 Laura Kelly, 사이버공격 대응 재난 선포·행정명령 발령</a></h3><span class="news-orig">Kansas Governor Laura Kelly Issues Disaster Declaration, Executive Order in Response to Cyberattack</span><p class="news-sum">캔자스 주지사가 사이버공격에 대응해 재난을 선포하고 행정명령을 발령했다.</p><span class="news-meta">DataBreaches.Net · 2026-12-23 21:29</span></article>
+<article class="news-item"><h3><a href="https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html" target="_blank" rel="noopener">리눅스 커널 CVE 548건이 하루에 공개, 14년 된 로컬 커널 메모리 읽기 취약점이 대표적</a></h3><span class="news-orig">548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability</span><p class="news-sum">하루 동안 리눅스 커널 CVE 548건이 공개됐으며 14년 된 로컬 커널 메모리 읽기 취약점이 대표 사례로 꼽힌다.</p><span class="news-meta">The Hacker News · 2026-12-23 21:16</span></article>
+<article class="news-item"><h3><a href="https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html" target="_blank" rel="noopener">Redis, 침해 이후 탈취된 자격증명이 무단 접근에 사용됐음을 확인</a></h3><span class="news-orig">Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach</span><p class="news-sum">Redis가 침해 이후 탈취된 자격증명이 무단 접근에 사용됐다고 확인했다는 내용이다.</p><span class="news-meta">The Hacker News · 2026-12-23 21:09</span></article>
 <article class="news-item"><h3><a href="https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update" target="_blank" rel="noopener">애플, 최신 보안 업데이트에서 악용된 아이폰 결함 수정</a></h3><span class="news-orig">Apple fixes exploited iPhone flaw in latest security update</span><p class="news-sum">애플이 실제 악용된 아이폰 결함을 최신 보안 업데이트로 수정했다는 소식이다.</p><span class="news-meta">Malwarebytes · 2026-12-23 21:05</span></article>
 <article class="news-item"><h3><a href="https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/" target="_blank" rel="noopener">벤더 침해로 Sompo 기록 최대 2,757만 건 위험에 노출</a></h3><span class="news-orig">Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk</span><p class="news-sum">벤더 침해로 Sompo 기록 최대 2,757만 건이 위험에 노출됐다.</p><span class="news-meta">SecurityWeek · 2026-12-23 20:49</span></article>
 <article class="news-item"><h3><a href="https://www.csoonline.com/article/4264889/w3cs-html-checker-checked-hackers-into-its-internal-network.html" target="_blank" rel="noopener">W3C의 HTML 검사기가 해커를 내부 네트워크로 들였다</a></h3><span class="news-orig">W3C’s HTML checker checked hackers into its internal network</span><p class="news-sum">W3C의 HTML 검사기가 해커를 내부 네트워크로 들이는 통로가 됐다.</p><span class="news-meta">CSO Online · 2026-12-23 20:46</span></article>
